@@ -13,61 +13,270 @@
   </style>
 </head>
 <body>
-  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <nav class="navbar" id="navbar"><div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg><span>CompLearn</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#lessons">บทเรียน</a></li>
+      <li><a href="../index.html#topics">หัวข้อ</a></li>
+      <li><a href="../index.html#about">เกี่ยวกับ</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div></nav>
   <div class="progress-bar-wrap"><div id="readProgress"></div></div>
 
   <div class="lesson-hero">
     <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
     <div class="lesson-badge badge-purple">🧠 บทที่ 2 · ซอฟต์แวร์</div>
     <h1>ซอฟต์แวร์และ<br>ระบบปฏิบัติการ</h1>
-    <p class="lead">ทำความเข้าใจโปรแกรมที่ทำให้คอมพิวเตอร์มีชีวิต ตั้งแต่ระบบปฏิบัติการไปจนถึงแอปในชีวิตประจำวัน</p>
+    <p class="lead">ทำความเข้าใจโปรแกรมที่ทำให้คอมพิวเตอร์มีชีวิต
+      ตั้งแต่ระบบปฏิบัติการไปจนถึงแอปพลิเคชันในชีวิตประจำวัน</p>
   </div>
 
   <div class="lesson-body">
-    <h2 class="reveal">ซอฟต์แวร์คืออะไร?</h2>
-    <p class="reveal"><strong>ซอฟต์แวร์ (Software)</strong> คือชุดคำสั่งที่บอกให้ฮาร์ดแวร์ทำงานตามที่ต้องการ</p>
 
-    <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">🖥️</div><h4>ซอฟต์แวร์ระบบ</h4><p>ควบคุมการทำงานพื้นฐาน เช่น ระบบปฏิบัติการ ไดรเวอร์</p></div>
-      <div class="concept-card"><div class="icon">📱</div><h4>ซอฟต์แวร์ประยุกต์</h4><p>โปรแกรมที่ใช้งานทั่วไป เช่น Word, Chrome, LINE, เกม</p></div>
+
+    <!-- จุดประสงค์การเรียนรู้ -->
+    <div class="info-box reveal">
+      <strong>🎯 จุดประสงค์การเรียนรู้ (Learning Objectives)</strong>
+      เมื่อเรียนจบบทนี้ ผู้เรียนจะสามารถ:
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>อธิบายความหมายของซอฟต์แวร์และบอกความแตกต่างจากฮาร์ดแวร์ได้</li>
+        <li>จำแนกประเภทซอฟต์แวร์ (ซอฟต์แวร์ระบบ, ซอฟต์แวร์ประยุกต์, ซอฟต์แวร์อรรถประโยชน์) ได้</li>
+        <li>อธิบายหน้าที่หลักของระบบปฏิบัติการได้อย่างน้อย 5 ข้อ</li>
+        <li>เปรียบเทียบ OS ยอดนิยม (Windows, macOS, Linux, Android, iOS) ได้</li>
+        <li>เข้าใจระบบไฟล์ นามสกุลไฟล์ และโครงสร้างโฟลเดอร์</li>
+        <li>อธิบายความแตกต่างระหว่างซอฟต์แวร์ลิขสิทธิ์กับโอเพนซอร์สได้</li>
+      </ol>
     </div>
 
-    <h2 class="reveal">ระบบปฏิบัติการ (Operating System)</h2>
-    <p class="reveal"><strong>OS</strong> คือซอฟต์แวร์หลักที่เป็นตัวกลางระหว่างฮาร์ดแวร์กับผู้ใช้ จัดการทรัพยากรทั้งหมดของเครื่อง</p>
+    <div class="tip-box reveal">
+      <strong>📋 สิ่งที่ควรรู้ก่อนเรียน</strong>
+      ควรเข้าใจพื้นฐานฮาร์ดแวร์จากบทที่ 1 มาก่อน โดยเฉพาะหน้าที่ของ CPU, RAM และ Storage
+    </div>
 
+    <h2 class="reveal">1. ซอฟต์แวร์คืออะไร?</h2>
+    <p class="reveal">
+      <strong>ซอฟต์แวร์ (Software)</strong> คือชุดคำสั่ง (Program) ที่เขียนขึ้นด้วยภาษาคอมพิวเตอร์ เพื่อสั่งให้ฮาร์ดแวร์ทำงานตามที่ต้องการ ซอฟต์แวร์ไม่มีตัวตนทางกายภาพ แต่เป็นสิ่งที่ทำให้คอมพิวเตอร์กลายเป็นเครื่องมืออันทรงพลัง
+    </p>
+    <p class="reveal">
+      ลองจินตนาการว่าฮาร์ดแวร์เป็น <strong>"ร่างกาย"</strong> ซอฟต์แวร์ก็เป็น <strong>"จิตวิญญาณ"</strong> ที่ทำให้ร่างกายเคลื่อนไหวและทำงานได้ ถ้ามีแค่ร่างกาย (ฮาร์ดแวร์) แต่ไม่มีจิตวิญญาณ (ซอฟต์แวร์) ก็ไม่สามารถทำอะไรได้เลย
+    </p>
+
+    <h2 class="reveal">2. ประเภทของซอฟต์แวร์</h2>
+    <p class="reveal">ซอฟต์แวร์สามารถจำแนกออกเป็น 3 ประเภทหลัก ตามลักษณะการทำงาน:</p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🖥️</div><h4>ซอฟต์แวร์ระบบ (System Software)</h4><p>ซอฟต์แวร์ที่ควบคุมการทำงานพื้นฐานของคอมพิวเตอร์โดยตรง ทำหน้าที่เป็นตัวกลางระหว่างฮาร์ดแวร์กับผู้ใช้ ตัวอย่าง: ระบบปฏิบัติการ (Windows, macOS, Linux) และไดรเวอร์ต่าง ๆ</p></div>
+      <div class="concept-card"><div class="icon">📱</div><h4>ซอฟต์แวร์ประยุกต์ (Application Software)</h4><p>โปรแกรมที่ผู้ใช้ติดตั้งเพื่อทำงานเฉพาะอย่าง เช่น Microsoft Word (พิมพ์เอกสาร), Chrome (ท่องเว็บ), LINE (แชท), Photoshop (แต่งภาพ), เกมต่าง ๆ</p></div>
+      <div class="concept-card"><div class="icon">🔧</div><h4>ซอฟต์แวร์อรรถประโยชน์ (Utility Software)</h4><p>โปรแกรมที่ช่วยดูแลรักษาระบบ เช่น โปรแกรมป้องกันไวรัส, โปรแกรมสำรองข้อมูล, โปรแกรมจัดการดิสก์, โปรแกรมบีบอัดไฟล์ (WinRAR, 7-Zip)</p></div>
+      <div class="concept-card"><div class="icon">💻</div><h4>ซอฟต์แวร์พัฒนา (Development Tools)</h4><p>เครื่องมือสำหรับสร้างซอฟต์แวร์อื่น เช่น Visual Studio Code, Python IDLE, Android Studio ใช้เขียนโค้ดและสร้างแอป</p></div>
+    </div>
+
+
+    <h2 class="reveal">3. ระบบปฏิบัติการ (Operating System — OS)</h2>
+    <p class="reveal">
+      <strong>ระบบปฏิบัติการ</strong> คือซอฟต์แวร์ระบบที่สำคัญที่สุด เป็นโปรแกรมแรกที่ทำงานเมื่อเปิดเครื่อง และทำหน้าที่เป็น <strong>"ผู้จัดการ"</strong> ที่ดูแลทุกอย่างภายในคอมพิวเตอร์
+    </p>
+
+    <h3 class="reveal">หน้าที่หลักของระบบปฏิบัติการ</h3>
     <table class="data-table reveal">
-      <thead><tr><th>ระบบปฏิบัติการ</th><th>ผู้พัฒนา</th><th>ใช้กับ</th><th>จุดเด่น</th></tr></thead>
+      <thead><tr><th>หน้าที่</th><th>คำอธิบาย</th><th>ตัวอย่าง</th></tr></thead>
       <tbody>
-        <tr><td><strong>Windows 11</strong></td><td>Microsoft</td><td>PC, แล็บท็อป</td><td>รองรับซอฟต์แวร์หลากหลาย</td></tr>
-        <tr><td><strong>macOS</strong></td><td>Apple</td><td>Mac, MacBook</td><td>ดีไซน์สวย เสถียรภาพสูง</td></tr>
-        <tr><td><strong>Linux</strong></td><td>Open Source</td><td>PC, เซิร์ฟเวอร์</td><td>ฟรี ปลอดภัย ยืดหยุ่น</td></tr>
-        <tr><td><strong>Android</strong></td><td>Google</td><td>มือถือ, แท็บเล็ต</td><td>แอปมาก ปรับแต่งได้</td></tr>
-        <tr><td><strong>iOS</strong></td><td>Apple</td><td>iPhone, iPad</td><td>ปลอดภัย อัปเดตนาน</td></tr>
+        <tr><td><strong>จัดการกระบวนการ (Process Management)</strong></td><td>ควบคุมโปรแกรมหลายตัวให้ทำงานพร้อมกัน แบ่งเวลา CPU</td><td>เปิด Chrome + LINE + Spotify พร้อมกัน</td></tr>
+        <tr><td><strong>จัดการหน่วยความจำ (Memory Management)</strong></td><td>จัดสรร RAM ให้แต่ละแอป ป้องกันไม่ให้แอปหนึ่งเข้าถึงข้อมูลของอีกแอป</td><td>แรม 8 GB แบ่งให้ Chrome 2 GB, เกม 4 GB</td></tr>
+        <tr><td><strong>จัดการไฟล์ (File Management)</strong></td><td>จัดระบบไฟล์และโฟลเดอร์ สร้าง ลบ คัดลอก ย้ายไฟล์</td><td>File Explorer ใน Windows, Finder ใน macOS</td></tr>
+        <tr><td><strong>จัดการอุปกรณ์ (Device Management)</strong></td><td>ควบคุมอุปกรณ์ I/O ผ่านไดรเวอร์ ทำให้ OS สื่อสารกับเมาส์ เครื่องพิมพ์ ฯลฯ</td><td>ติดตั้ง Driver เครื่องพิมพ์ใหม่</td></tr>
+        <tr><td><strong>ส่วนติดต่อผู้ใช้ (User Interface)</strong></td><td>ให้ผู้ใช้สั่งงานคอมพิวเตอร์ได้ง่าย ทั้งแบบกราฟิก (GUI) และพิมพ์คำสั่ง (CLI)</td><td>Desktop, Taskbar, เมนู Start</td></tr>
+        <tr><td><strong>ดูแลความปลอดภัย (Security)</strong></td><td>ตรวจสอบสิทธิ์ผู้ใช้ ป้องกันไวรัส เข้ารหัสข้อมูล</td><td>รหัสผ่าน Login, Windows Defender</td></tr>
       </tbody>
     </table>
 
-    <h2 class="reveal">ไฟล์และโฟลเดอร์</h2>
-    <p class="reveal">ชื่อไฟล์มีนามสกุล (Extension) บอกประเภท เช่น <code>.jpg</code> (รูป), <code>.mp4</code> (วิดีโอ), <code>.pdf</code> (เอกสาร)</p>
+    <h3 class="reveal">ระบบปฏิบัติการยอดนิยม</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>OS</th><th>ผู้พัฒนา</th><th>ใช้กับ</th><th>ส่วนแบ่งตลาด</th><th>จุดเด่น</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Windows 11</strong></td><td>Microsoft</td><td>PC, แล็บท็อป</td><td>~72% (Desktop)</td><td>รองรับซอฟต์แวร์มากที่สุด เหมาะเล่นเกม</td></tr>
+        <tr><td><strong>macOS Sequoia</strong></td><td>Apple</td><td>iMac, MacBook</td><td>~15% (Desktop)</td><td>เสถียร ดีไซน์สวย ทำงานร่วมกับ iPhone</td></tr>
+        <tr><td><strong>Linux (Ubuntu)</strong></td><td>ชุมชน Open Source</td><td>PC, เซิร์ฟเวอร์</td><td>~4% (Desktop), 96% (เซิร์ฟเวอร์)</td><td>ฟรี ปลอดภัย ยืดหยุ่น</td></tr>
+        <tr><td><strong>Android 15</strong></td><td>Google</td><td>มือถือ, แท็บเล็ต</td><td>~72% (Mobile)</td><td>แอปเยอะ ปรับแต่งได้ ยี่ห้อหลากหลาย</td></tr>
+        <tr><td><strong>iOS 18</strong></td><td>Apple</td><td>iPhone, iPad</td><td>~27% (Mobile)</td><td>ปลอดภัยมาก อัปเดตนาน 5–6 ปี</td></tr>
+        <tr><td><strong>ChromeOS</strong></td><td>Google</td><td>Chromebook</td><td>~2% (Desktop)</td><td>เบา เร็ว เน้นใช้ผ่านเว็บ ราคาถูก</td></tr>
+      </tbody>
+    </table>
 
+
+    <h3 class="reveal">GUI vs CLI</h3>
     <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">📄</div><h4>ไฟล์เอกสาร</h4><p>.doc, .pdf, .txt, .pptx, .xlsx</p></div>
-      <div class="concept-card"><div class="icon">🖼️</div><h4>ไฟล์รูปภาพ</h4><p>.jpg, .png, .gif, .webp, .svg</p></div>
-      <div class="concept-card"><div class="icon">🎵</div><h4>ไฟล์เสียง/วิดีโอ</h4><p>.mp3, .wav, .mp4, .mov</p></div>
-      <div class="concept-card"><div class="icon">⚙️</div><h4>ไฟล์โปรแกรม</h4><p>.exe (Win), .app (Mac), .apk (Android)</p></div>
+      <div class="concept-card"><div class="icon">🖼️</div><h4>GUI (Graphical User Interface)</h4><p>ส่วนติดต่อแบบกราฟิก ใช้เมาส์คลิกไอคอน หน้าต่าง ปุ่ม เมนู ใช้งานง่ายสำหรับทุกคน ตัวอย่าง: Windows Desktop, macOS Finder</p></div>
+      <div class="concept-card"><div class="icon">⬛</div><h4>CLI (Command-Line Interface)</h4><p>ส่วนติดต่อแบบพิมพ์คำสั่ง ใช้แป้นพิมพ์พิมพ์คำสั่งโดยตรง ทำงานได้เร็วและอัตโนมัติได้ ตัวอย่าง: Command Prompt, Terminal, PowerShell</p></div>
     </div>
 
-    <h2 class="reveal">ซอฟต์แวร์โอเพนซอร์ส</h2>
-    <p class="reveal"><strong>Open Source</strong> คือซอฟต์แวร์ที่เปิดโค้ดให้ใช้ฟรี เช่น Linux, Firefox, LibreOffice</p>
+    <h2 class="reveal">4. กระบวนการบูต (Boot Process)</h2>
+    <p class="reveal">เมื่อกดปุ่มเปิดเครื่อง คอมพิวเตอร์ทำงานตามขั้นตอนนี้:</p>
+    <ol class="reveal">
+      <li><strong>Power On</strong> — จ่ายไฟให้ส่วนประกอบทั้งหมด</li>
+      <li><strong>BIOS/UEFI</strong> — โปรแกรมในชิปบนเมนบอร์ดตรวจสอบฮาร์ดแวร์ (POST: Power-On Self Test)</li>
+      <li><strong>Boot Loader</strong> — ค้นหาและโหลดระบบปฏิบัติการจาก HDD/SSD</li>
+      <li><strong>Kernel Load</strong> — แกนหลักของ OS เริ่มทำงาน จัดการฮาร์ดแวร์ทั้งหมด</li>
+      <li><strong>Login Screen</strong> — แสดงหน้าจอให้ผู้ใช้ล็อกอิน</li>
+      <li><strong>Desktop/Home</strong> — โหลด GUI และโปรแกรมเริ่มต้น พร้อมใช้งาน</li>
+    </ol>
 
-    <div class="tip-box reveal"><strong>✅ ซอฟต์แวร์ฟรีแนะนำ</strong> Google Docs · Canva · GIMP · Audacity · VS Code</div>
+    <div class="info-box reveal">
+      <strong>💡 ทำไมเครื่อง SSD บูตเร็วกว่า?</strong>
+      เพราะ SSD อ่านข้อมูลเร็วกว่า HDD หลายสิบเท่า ขั้นตอน Boot Loader จึงดึงไฟล์ OS ได้เร็วมาก คอมพิวเตอร์ที่ใช้ SSD มักบูตเสร็จภายใน 10–15 วินาที
+    </div>
 
-    <h2 class="reveal">สรุปบทเรียน</h2>
+    <h2 class="reveal">5. ไฟล์และโฟลเดอร์</h2>
+    <p class="reveal">
+      ระบบปฏิบัติการจัดระเบียบข้อมูลด้วยระบบ <strong>ไฟล์ (File)</strong> และ <strong>โฟลเดอร์ (Folder/Directory)</strong> โครงสร้างเป็นแบบลำดับชั้น (Hierarchy) คล้ายต้นไม้กลับหัว
+    </p>
+    <p class="reveal">
+      ทุกไฟล์จะมี <strong>ชื่อไฟล์</strong> + <strong>นามสกุล (Extension)</strong> ต่อท้ายด้วยจุด เพื่อบอกว่าเป็นไฟล์ประเภทใดและเปิดด้วยโปรแกรมอะไร
+    </p>
+
+    <h3 class="reveal">นามสกุลไฟล์ที่พบบ่อย</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>หมวด</th><th>นามสกุล</th><th>โปรแกรมที่เปิด</th><th>ลักษณะ</th></tr></thead>
+      <tbody>
+        <tr><td>📄 เอกสาร</td><td>.docx, .pdf, .txt, .pptx, .xlsx</td><td>Word, Acrobat, Notepad, PowerPoint, Excel</td><td>ข้อความ ตาราง สไลด์</td></tr>
+        <tr><td>🖼️ รูปภาพ</td><td>.jpg, .png, .gif, .webp, .svg</td><td>Photos, Preview, เบราว์เซอร์</td><td>ภาพถ่าย กราฟิก อนิเมชัน</td></tr>
+        <tr><td>🎵 เสียง</td><td>.mp3, .wav, .aac, .flac</td><td>VLC, Spotify, Music</td><td>เพลง เสียงบรรยาย พอดแคสต์</td></tr>
+        <tr><td>🎬 วิดีโอ</td><td>.mp4, .mov, .avi, .mkv</td><td>VLC, QuickTime, YouTube</td><td>หนัง คลิป การบรรยาย</td></tr>
+        <tr><td>📦 บีบอัด</td><td>.zip, .rar, .7z, .tar.gz</td><td>WinRAR, 7-Zip, Archive</td><td>ไฟล์หลายตัวรวมเป็นไฟล์เดียว</td></tr>
+        <tr><td>⚙️ โปรแกรม</td><td>.exe, .msi, .app, .apk, .dmg</td><td>OS จะรันเอง</td><td>ไฟล์ติดตั้งหรือรันโปรแกรม</td></tr>
+      </tbody>
+    </table>
+
+
+    <h3 class="reveal">ระบบไฟล์ (File System)</h3>
+    <p class="reveal">ระบบไฟล์คือวิธีที่ OS จัดเก็บและจัดระเบียบข้อมูลบน HDD/SSD แต่ละ OS ใช้ระบบไฟล์ต่างกัน:</p>
+    <table class="data-table reveal">
+      <thead><tr><th>ระบบไฟล์</th><th>ใช้กับ</th><th>จุดเด่น</th></tr></thead>
+      <tbody>
+        <tr><td><strong>NTFS</strong></td><td>Windows</td><td>รองรับไฟล์ใหญ่ มีระบบสิทธิ์ เข้ารหัสได้</td></tr>
+        <tr><td><strong>APFS</strong></td><td>macOS, iOS</td><td>เร็วมากกับ SSD มีการเข้ารหัสในตัว</td></tr>
+        <tr><td><strong>ext4</strong></td><td>Linux</td><td>เสถียร ทนทาน ใช้กับเซิร์ฟเวอร์มาก</td></tr>
+        <tr><td><strong>FAT32</strong></td><td>Flash Drive</td><td>ใช้ได้กับทุก OS แต่จำกัดไฟล์ไม่เกิน 4 GB</td></tr>
+        <tr><td><strong>exFAT</strong></td><td>Flash Drive, SD Card</td><td>ใช้ได้กับทุก OS ไม่จำกัดขนาดไฟล์</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">6. ซอฟต์แวร์ลิขสิทธิ์ vs โอเพนซอร์ส</h2>
+    <p class="reveal">
+      ซอฟต์แวร์มีรูปแบบลิขสิทธิ์หลายแบบที่นักเรียนควรรู้จัก เพื่อใช้งานอย่างถูกกฎหมาย
+    </p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>ประเภท</th><th>ค่าใช้จ่าย</th><th>ดูโค้ดได้?</th><th>แก้ไขแจกจ่ายได้?</th><th>ตัวอย่าง</th></tr></thead>
+      <tbody>
+        <tr><td><strong>ซอฟต์แวร์ลิขสิทธิ์ (Proprietary)</strong></td><td>ซื้อ/สมัครสมาชิก</td><td>❌ ไม่ได้</td><td>❌ ไม่ได้</td><td>Microsoft Office, Adobe, Windows</td></tr>
+        <tr><td><strong>Freeware</strong></td><td>ฟรี</td><td>❌ ไม่ได้</td><td>❌ ไม่ได้</td><td>VLC, Discord, Zoom (Free)</td></tr>
+        <tr><td><strong>Shareware/Trial</strong></td><td>ทดลองฟรี → ต้องซื้อ</td><td>❌ ไม่ได้</td><td>❌ ไม่ได้</td><td>WinRAR, Sublime Text</td></tr>
+        <tr><td><strong>Open Source</strong></td><td>ฟรี</td><td>✅ ได้</td><td>✅ ได้</td><td>Linux, Firefox, LibreOffice, GIMP</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box reveal">
+      <strong>⚖️ ทำไมต้องสนใจลิขสิทธิ์ซอฟต์แวร์?</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>การใช้ซอฟต์แวร์ละเมิดลิขสิทธิ์ (โปรแกรมเถื่อน) ผิดกฎหมายในประเทศไทย มีโทษปรับและจำคุก</li>
+        <li>ซอฟต์แวร์เถื่อนมักมีไวรัสหรือมัลแวร์แฝงมาด้วย</li>
+        <li>ปัจจุบันมีซอฟต์แวร์ฟรีคุณภาพสูงมากมาย ไม่จำเป็นต้องใช้ของเถื่อน</li>
+      </ul>
+    </div>
+
+    <h3 class="reveal">ซอฟต์แวร์ฟรีแนะนำสำหรับนักเรียน</h3>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">📝</div><h4>Google Docs / Slides / Sheets</h4><p>ทำงานเอกสาร สไลด์ ตาราง ฟรี ใช้ร่วมกันออนไลน์ได้</p></div>
+      <div class="concept-card"><div class="icon">🎨</div><h4>Canva</h4><p>ออกแบบกราฟิก โปสเตอร์ Infographic ใช้ง่ายมาก</p></div>
+      <div class="concept-card"><div class="icon">🖌️</div><h4>GIMP</h4><p>แต่งภาพคุณภาพระดับมืออาชีพ ทดแทน Photoshop ได้</p></div>
+      <div class="concept-card"><div class="icon">🎬</div><h4>DaVinci Resolve</h4><p>ตัดต่อวิดีโอระดับมืออาชีพ ฟรี ใช้ในอุตสาหกรรมจริง</p></div>
+      <div class="concept-card"><div class="icon">🎵</div><h4>Audacity</h4><p>บันทึกและตัดต่อเสียง ฟรี Open Source</p></div>
+      <div class="concept-card"><div class="icon">💻</div><h4>VS Code</h4><p>เขียนโค้ดทุกภาษา ฟรี ใช้โดยโปรแกรมเมอร์ทั่วโลก</p></div>
+    </div>
+
+
+    <h2 class="reveal">7. การติดตั้งและอัปเดตซอฟต์แวร์</h2>
+    <p class="reveal">การติดตั้งซอฟต์แวร์ในปัจจุบันมีหลายวิธี ขึ้นอยู่กับอุปกรณ์:</p>
+    <table class="data-table reveal">
+      <thead><tr><th>แพลตฟอร์ม</th><th>วิธีติดตั้ง</th><th>ร้านค้า (App Store)</th></tr></thead>
+      <tbody>
+        <tr><td>Windows</td><td>ดาวน์โหลด .exe/.msi หรือ Microsoft Store</td><td>Microsoft Store</td></tr>
+        <tr><td>macOS</td><td>ดาวน์โหลด .dmg หรือ Mac App Store</td><td>Mac App Store</td></tr>
+        <tr><td>Linux</td><td>Package Manager (apt, snap) หรือ Software Center</td><td>Snap Store, Flatpak</td></tr>
+        <tr><td>Android</td><td>Google Play Store</td><td>Play Store</td></tr>
+        <tr><td>iOS</td><td>App Store เท่านั้น</td><td>App Store</td></tr>
+      </tbody>
+    </table>
+
+    <div class="warn-box reveal">
+      <strong>⚠️ ข้อควรระวังในการติดตั้งซอฟต์แวร์</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>ดาวน์โหลดจากเว็บไซต์ทางการเท่านั้น</li>
+        <li>อ่านเงื่อนไขก่อนติดตั้ง ระวัง Bundled Software (โปรแกรมพ่วง)</li>
+        <li>อัปเดตซอฟต์แวร์เป็นประจำ เพื่อปิดช่องโหว่ด้านความปลอดภัย</li>
+        <li>ไม่ติดตั้งไฟล์ .apk/.exe จากแหล่งที่ไม่น่าเชื่อถือ</li>
+      </ul>
+    </div>
+
+    <h2 class="reveal">8. แอปพลิเคชันบนเว็บ (Web Application)</h2>
+    <p class="reveal">
+      ปัจจุบันมีซอฟต์แวร์มากมายที่ทำงานบน <strong>เว็บเบราว์เซอร์</strong> โดยไม่ต้องติดตั้ง เรียกว่า <strong>Web App</strong> หรือ <strong>SaaS (Software as a Service)</strong> เช่น Gmail, Google Docs, Canva, Notion, Figma
+    </p>
+    <p class="reveal">ข้อดีของ Web App:</p>
     <ul class="reveal">
-      <li>🧠 ซอฟต์แวร์ = ชุดคำสั่งที่บอกให้ฮาร์ดแวร์ทำงาน</li>
-      <li>🖥️ ระบบปฏิบัติการเป็นตัวกลางระหว่างผู้ใช้กับฮาร์ดแวร์</li>
-      <li>📁 ไฟล์มีนามสกุลบอกประเภท</li>
-      <li>🆓 Open Source คือซอฟต์แวร์ที่ใช้ฟรีและเปิดโค้ด</li>
+      <li>✅ ไม่ต้องติดตั้ง ใช้งานได้ทันทีผ่านเบราว์เซอร์</li>
+      <li>✅ อัปเดตอัตโนมัติ ไม่ต้องดาวน์โหลดเวอร์ชันใหม่เอง</li>
+      <li>✅ ใช้ได้ทุกอุปกรณ์ที่มีเบราว์เซอร์ (คอม มือถือ แท็บเล็ต)</li>
+      <li>✅ ทำงานร่วมกันหลายคนพร้อมกันได้ (Collaboration)</li>
     </ul>
+
+    <h2 class="reveal">9. สรุปบทเรียน</h2>
+    <div class="info-box reveal">
+      <strong>📝 สรุปสาระสำคัญ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>🧠 ซอฟต์แวร์ = ชุดคำสั่งที่ทำให้ฮาร์ดแวร์ทำงาน</li>
+        <li>📂 แบ่งเป็น 3 ประเภท: ระบบ, ประยุกต์, อรรถประโยชน์</li>
+        <li>🖥️ OS คือตัวกลางระหว่างผู้ใช้กับฮาร์ดแวร์ จัดการทุกอย่าง</li>
+        <li>📁 ไฟล์มีนามสกุลบอกประเภท ใช้เปิดด้วยโปรแกรมที่เหมาะสม</li>
+        <li>🆓 มี Open Source ให้ใช้ฟรีมากมาย ไม่จำเป็นต้องใช้ของเถื่อน</li>
+        <li>🌐 Web App ใช้ผ่านเบราว์เซอร์ได้ทันทีไม่ต้องติดตั้ง</li>
+      </ul>
+    </div>
+
+    <!-- กิจกรรมท้ายบท -->
+    <h2 class="reveal">📝 กิจกรรมท้ายบท</h2>
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 1: สำรวจเครื่องของตัวเอง</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>ระบบปฏิบัติการที่ใช้อยู่คืออะไร? เวอร์ชันอะไร?</li>
+        <li>มีโปรแกรมอะไรติดตั้งอยู่บ้าง? จัดหมวดเป็น System / Application / Utility</li>
+        <li>ลองเปิด File Explorer แล้วดูว่ามีไดรฟ์อะไรบ้าง (C:, D:) แต่ละอันมีพื้นที่เท่าไหร่?</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 2: จับคู่นามสกุลไฟล์</strong>
+      <p style="margin-top:8px;">จงบอกว่าไฟล์ต่อไปนี้เป็นไฟล์ประเภทใด และเปิดด้วยโปรแกรมอะไร:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>report.pdf</li>
+        <li>vacation.jpg</li>
+        <li>song.mp3</li>
+        <li>presentation.pptx</li>
+        <li>game_setup.exe</li>
+        <li>backup.zip</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 3: เปรียบเทียบ OS</strong>
+      <p style="margin-top:8px;">เลือก OS 2 ตัว แล้วเขียนเปรียบเทียบในประเด็น: ราคา, การใช้งาน, ความปลอดภัย, จำนวนแอปที่รองรับ และเหมาะกับใคร (อย่างน้อย 5 บรรทัด)</p>
+    </div>
 
     <div class="lesson-nav">
       <a href="lesson1.html">← บทที่ 1: ฮาร์ดแวร์</a>

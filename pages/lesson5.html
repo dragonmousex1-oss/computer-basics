@@ -13,69 +13,277 @@
   </style>
 </head>
 <body>
-  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <nav class="navbar" id="navbar"><div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg><span>CompLearn</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#lessons">บทเรียน</a></li>
+      <li><a href="../index.html#topics">หัวข้อ</a></li>
+      <li><a href="../index.html#about">เกี่ยวกับ</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div></nav>
   <div class="progress-bar-wrap"><div id="readProgress"></div></div>
 
   <div class="lesson-hero">
     <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
     <div class="lesson-badge badge-red">🔐 บทที่ 5 · ความปลอดภัย</div>
     <h1>ความปลอดภัย<br>ทางไซเบอร์</h1>
-    <p class="lead">เรียนรู้วิธีปกป้องตนเองจากภัยคุกคามออนไลน์ ตั้งรหัสผ่านอย่างมั่นใจ และท่องอินเทอร์เน็ตอย่างปลอดภัย</p>
+    <p class="lead">เรียนรู้วิธีปกป้องตนเองจากภัยคุกคามออนไลน์
+      ตั้งรหัสผ่านอย่างมั่นใจ และท่องอินเทอร์เน็ตอย่างปลอดภัย</p>
   </div>
 
   <div class="lesson-body">
-    <h2 class="reveal">ภัยคุกคามทางไซเบอร์</h2>
-    <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">🦠</div><h4>มัลแวร์</h4><p>ซอฟต์แวร์อันตราย: ไวรัส เวิร์ม โทรจัน แรนซัมแวร์</p></div>
-      <div class="concept-card"><div class="icon">🎣</div><h4>ฟิชชิ่ง</h4><p>หลอกลวงด้วยอีเมล/เว็บปลอมให้กรอกข้อมูลส่วนตัว</p></div>
-      <div class="concept-card"><div class="icon">💀</div><h4>แรนซัมแวร์</h4><p>เข้ารหัสไฟล์แล้วเรียกค่าไถ่</p></div>
-      <div class="concept-card"><div class="icon">👁️</div><h4>สปายแวร์</h4><p>แอบสอดแนมข้อมูลและรหัสผ่าน</p></div>
+
+
+    <!-- จุดประสงค์การเรียนรู้ -->
+    <div class="info-box reveal">
+      <strong>🎯 จุดประสงค์การเรียนรู้ (Learning Objectives)</strong>
+      เมื่อเรียนจบบทนี้ ผู้เรียนจะสามารถ:
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>ระบุภัยคุกคามทางไซเบอร์ที่พบบ่อย (มัลแวร์ ฟิชชิ่ง แรนซัมแวร์ สปายแวร์) พร้อมอธิบายวิธีทำงานได้</li>
+        <li>อธิบายหลักการสร้างรหัสผ่านที่แข็งแรงและปลอดภัยได้</li>
+        <li>อธิบายหลักการ Two-Factor Authentication (2FA) และนำไปใช้ได้</li>
+        <li>สังเกตและจำแนกอีเมล/ข้อความฟิชชิ่งได้</li>
+        <li>ปฏิบัติตนอย่างปลอดภัยบนโซเชียลมีเดียได้</li>
+        <li>อธิบายแนวคิด Digital Footprint และผลกระทบระยะยาวได้</li>
+        <li>ระบุกฎหมายที่เกี่ยวข้องกับการใช้อินเทอร์เน็ตในประเทศไทยได้</li>
+      </ol>
     </div>
 
-    <h2 class="reveal">วิธีป้องกันมัลแวร์</h2>
-    <ul class="reveal">
-      <li>✅ ติดตั้งและอัปเดต Antivirus อยู่เสมอ</li>
-      <li>✅ อัปเดต OS และแอปให้เป็นเวอร์ชันล่าสุด</li>
-      <li>✅ ไม่ดาวน์โหลดไฟล์จากเว็บที่ไม่น่าเชื่อถือ</li>
-      <li>✅ ไม่เปิดไฟล์แนบจากคนแปลกหน้า</li>
-      <li>✅ สำรองข้อมูลเป็นประจำ (Backup)</li>
-    </ul>
+    <div class="warn-box reveal">
+      <strong>⚠️ ทำไมบทนี้สำคัญมาก?</strong>
+      <p style="margin-top:8px;">ในปี 2024 ประเทศไทยมีผู้ถูกหลอกลวงออนไลน์สูญเสียเงินรวมกว่า <strong>60,000 ล้านบาท</strong> นักเรียนมัธยมเป็นกลุ่มเป้าหมายที่มิจฉาชีพเล็งเพราะยังขาดประสบการณ์ — บทนี้จะช่วยป้องกันไม่ให้ตกเป็นเหยื่อ</p>
+    </div>
 
-    <h2 class="reveal">รหัสผ่านที่ดี</h2>
+    <h2 class="reveal">1. ภัยคุกคามทางไซเบอร์ (Cyber Threats)</h2>
+    <p class="reveal">
+      <strong>ภัยคุกคามทางไซเบอร์</strong> คือความเสี่ยงที่อาจทำให้ข้อมูลส่วนตัว ทรัพย์สิน หรือชื่อเสียงเสียหาย ผ่านช่องทางเทคโนโลยีดิจิทัล มีหลายรูปแบบ:
+    </p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🦠</div><h4>ไวรัส (Virus)</h4><p>โปรแกรมที่แนบตัวไปกับไฟล์อื่น เมื่อเปิดไฟล์จะแพร่กระจายและทำลายระบบ ต้อง "เปิดไฟล์" จึงจะติด</p></div>
+      <div class="concept-card"><div class="icon">🐛</div><h4>เวิร์ม (Worm)</h4><p>แพร่กระจายผ่านเครือข่ายด้วยตัวเอง ไม่ต้องเปิดไฟล์ ทำให้เครือข่ายช้าลงหรือล่ม</p></div>
+      <div class="concept-card"><div class="icon">🐴</div><h4>โทรจัน (Trojan Horse)</h4><p>ปลอมตัวเป็นโปรแกรมที่มีประโยชน์ แต่ซ่อนโค้ดอันตรายไว้ข้างใน เช่น แอปเกมที่แอบขโมยข้อมูล</p></div>
+      <div class="concept-card"><div class="icon">💀</div><h4>แรนซัมแวร์ (Ransomware)</h4><p>เข้ารหัสไฟล์ทั้งหมดของเหยื่อ เรียกค่าไถ่ (มักเป็น Bitcoin) ถ้าไม่จ่ายก็ไม่ได้ข้อมูลคืน</p></div>
+      <div class="concept-card"><div class="icon">👁️</div><h4>สปายแวร์ (Spyware)</h4><p>แอบติดตั้งเพื่อสอดแนม บันทึกการพิมพ์ (Keylogger) ขโมยรหัสผ่าน ข้อมูลธนาคาร</p></div>
+      <div class="concept-card"><div class="icon">📢</div><h4>แอดแวร์ (Adware)</h4><p>แสดงโฆษณาที่ไม่ต้องการ Popup รัวๆ บางตัวเก็บข้อมูลพฤติกรรมของผู้ใช้</p></div>
+    </div>
+
+    <h3 class="reveal">วิธีป้องกันมัลแวร์</h3>
     <table class="data-table reveal">
-      <thead><tr><th>ตัวอย่าง</th><th>ความแข็งแรง</th><th>เหตุผล</th></tr></thead>
+      <thead><tr><th>มาตรการ</th><th>รายละเอียด</th><th>ตัวอย่างเครื่องมือ</th></tr></thead>
       <tbody>
-        <tr><td><code>123456</code></td><td>❌ แย่มาก</td><td>เดาง่าย ถูกแฮ็กมากที่สุด</td></tr>
-        <tr><td><code>password</code></td><td>❌ แย่</td><td>คำในพจนานุกรม</td></tr>
-        <tr><td><code>7kL#mT9!xR&wQ3</code></td><td>✅ ดีมาก</td><td>สุ่ม ผสมตัวอักษร ตัวเลข สัญลักษณ์</td></tr>
+        <tr><td><strong>ติดตั้ง Antivirus</strong></td><td>สแกนและลบมัลแวร์อัตโนมัติ</td><td>Windows Defender, Kaspersky, Bitdefender</td></tr>
+        <tr><td><strong>อัปเดต OS และแอป</strong></td><td>ปิดช่องโหว่ที่แฮ็กเกอร์ใช้เจาะ</td><td>Windows Update, App Store Update</td></tr>
+        <tr><td><strong>ไม่ดาวน์โหลดจากแหล่งไม่น่าเชื่อถือ</strong></td><td>ใช้เฉพาะเว็บทางการ หรือ App Store</td><td>—</td></tr>
+        <tr><td><strong>ไม่เปิดไฟล์แนบจากคนแปลกหน้า</strong></td><td>ไฟล์ .exe, .zip, .js อาจมีมัลแวร์</td><td>—</td></tr>
+        <tr><td><strong>Backup ข้อมูลเป็นประจำ</strong></td><td>ถ้าโดน Ransomware ยังกู้ข้อมูลได้</td><td>Google Drive, External HDD, iCloud</td></tr>
+        <tr><td><strong>เปิด Firewall</strong></td><td>กรองการเชื่อมต่อที่ไม่ได้รับอนุญาต</td><td>Windows Firewall, Router Firewall</td></tr>
       </tbody>
     </table>
 
-    <div class="info-box reveal"><strong>🔑 สูตรรหัสผ่านที่ดี</strong> 12 ตัวขึ้นไป · ผสมพิมพ์ใหญ่+เล็ก+ตัวเลข+สัญลักษณ์ · ไม่ใช้ข้อมูลส่วนตัว · ไม่ซ้ำกันทุกเว็บ</div>
 
-    <h2 class="reveal">Two-Factor Authentication (2FA)</h2>
-    <p class="reveal">เพิ่มชั้นความปลอดภัย นอกจากรหัสผ่านยังต้องยืนยันด้วย OTP, Authenticator App หรือลายนิ้วมือ</p>
+    <h2 class="reveal">2. รหัสผ่านที่ดีเป็นอย่างไร?</h2>
+    <p class="reveal">
+      รหัสผ่านคือด่านป้องกันด่านแรกของบัญชีออนไลน์ รหัสผ่านที่อ่อนแอเท่ากับเปิดประตูบ้านทิ้งไว้! แฮ็กเกอร์ใช้โปรแกรมเดารหัสผ่าน (Brute Force) ที่ลองได้ <strong>หลายพันล้านชุดต่อวินาที</strong>
+    </p>
 
-    <div class="tip-box reveal"><strong>✅ แนะนำ</strong> เปิด 2FA ทุกเว็บที่มีให้ โดยเฉพาะอีเมล ธนาคาร และ Social Media</div>
+    <h3 class="reveal">ตัวอย่างรหัสผ่านดี vs ไม่ดี</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>รหัสผ่าน</th><th>ความแข็งแรง</th><th>เวลาที่ใช้เดา</th><th>ปัญหา</th></tr></thead>
+      <tbody>
+        <tr><td><code>123456</code></td><td>❌ แย่มาก</td><td>&lt; 1 วินาที</td><td>เป็นรหัสที่ถูกแฮ็กมากที่สุดในโลก</td></tr>
+        <tr><td><code>password</code></td><td>❌ แย่</td><td>&lt; 1 วินาที</td><td>คำในพจนานุกรม โปรแกรมลองเป็นอันดับแรก</td></tr>
+        <tr><td><code>somchai2009</code></td><td>⚠️ อ่อน</td><td>~2 ชั่วโมง</td><td>ใช้ชื่อจริง+ปีเกิด เดาง่ายจาก Social Media</td></tr>
+        <tr><td><code>S0mphong#2024!</code></td><td>⚠️ พอใช้</td><td>~3 เดือน</td><td>มีสัญลักษณ์ แต่ยังคาดเดาได้</td></tr>
+        <tr><td><code>7kL#mT9!xR&amp;wQ3</code></td><td>✅ ดีมาก</td><td>>100 ปี</td><td>สุ่ม ยาว ผสมทุกประเภท</td></tr>
+        <tr><td><code>ม้าวิ่ง-บน-ดาว-99!</code></td><td>✅ ดีมาก</td><td>>1,000 ปี</td><td>Passphrase: ยาว จำง่าย เดาไม่ได้</td></tr>
+      </tbody>
+    </table>
 
-    <h2 class="reveal">สังเกตฟิชชิ่ง</h2>
+    <div class="info-box reveal">
+      <strong>🔑 5 กฎทองของรหัสผ่านที่ดี</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li><strong>ยาวอย่างน้อย 12 ตัวอักษร</strong> — ยิ่งยาวยิ่งเดายาก</li>
+        <li><strong>ผสม 4 ประเภท</strong> — ตัวพิมพ์ใหญ่ + ตัวพิมพ์เล็ก + ตัวเลข + สัญลักษณ์</li>
+        <li><strong>ไม่ใช้ข้อมูลส่วนตัว</strong> — ไม่ใช้ชื่อ วันเกิด เบอร์โทร ชื่อสัตว์เลี้ยง</li>
+        <li><strong>ไม่ซ้ำกันทุกเว็บ</strong> — ถ้าเว็บหนึ่งถูกแฮ็ก เว็บอื่นยังปลอดภัย</li>
+        <li><strong>ใช้ Password Manager</strong> — แอปจัดเก็บรหัสผ่านทั้งหมดอย่างปลอดภัย เช่น Bitwarden (ฟรี), 1Password</li>
+      </ol>
+    </div>
+
+    <h2 class="reveal">3. Two-Factor Authentication (2FA)</h2>
+    <p class="reveal">
+      <strong>2FA (การยืนยันตัวตน 2 ขั้นตอน)</strong> คือการเพิ่มชั้นความปลอดภัยอีกหนึ่งชั้น นอกจากรหัสผ่านแล้ว ต้องยืนยันด้วย <strong>"สิ่งที่มี"</strong> หรือ <strong>"สิ่งที่เป็น"</strong> อีกอย่างหนึ่ง
+    </p>
+
+    <h3 class="reveal">3 ปัจจัยในการยืนยันตัวตน</h3>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🧠</div><h4>สิ่งที่รู้ (Knowledge)</h4><p>รหัสผ่าน, PIN, คำถามลับ — สิ่งที่เก็บอยู่ในหัวของเรา</p></div>
+      <div class="concept-card"><div class="icon">📱</div><h4>สิ่งที่มี (Possession)</h4><p>มือถือ (OTP), Security Key, Authenticator App — สิ่งที่ต้อง "ถือ" อยู่</p></div>
+      <div class="concept-card"><div class="icon">🖐️</div><h4>สิ่งที่เป็น (Inherence)</h4><p>ลายนิ้วมือ, Face ID, สแกนม่านตา — ลักษณะทางกายภาพของเรา</p></div>
+    </div>
+
+    <h3 class="reveal">วิธี 2FA ที่ใช้กันทั่วไป</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>วิธี</th><th>ความปลอดภัย</th><th>ข้อดี</th><th>ข้อเสีย</th></tr></thead>
+      <tbody>
+        <tr><td><strong>SMS OTP</strong></td><td>⚠️ ปานกลาง</td><td>ใช้ง่าย ไม่ต้องติดตั้งอะไร</td><td>ถูก SIM Swap ได้ ส่งช้าบางที</td></tr>
+        <tr><td><strong>Authenticator App</strong></td><td>✅ สูง</td><td>ปลอดภัยกว่า SMS ทำงานออฟไลน์</td><td>ต้องติดตั้งแอป อาจหายถ้าเปลี่ยนเครื่อง</td></tr>
+        <tr><td><strong>Security Key (YubiKey)</strong></td><td>✅✅ สูงมาก</td><td>ปลอดภัยที่สุด กันฟิชชิ่งได้</td><td>ต้องซื้ออุปกรณ์ (800–2,000 บาท)</td></tr>
+        <tr><td><strong>Biometric (ลายนิ้วมือ/Face)</strong></td><td>✅ สูง</td><td>สะดวกมาก ไม่ต้องจำอะไร</td><td>ต้องมีอุปกรณ์ที่รองรับ</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip-box reveal">
+      <strong>✅ แนะนำอย่างยิ่ง</strong>
+      เปิด 2FA ทุกบัญชีที่มีให้ โดยเฉพาะ: อีเมลหลัก, ธนาคาร, Social Media (Facebook, Instagram, TikTok) — แม้รหัสผ่านหลุด แฮ็กเกอร์ก็เข้าไม่ได้ถ้าไม่มี OTP!
+    </div>
+
+
+    <h2 class="reveal">4. ฟิชชิ่ง — การหลอกลวงออนไลน์</h2>
+    <p class="reveal">
+      <strong>ฟิชชิ่ง (Phishing)</strong> คือการหลอกลวงให้เหยื่อเปิดเผยข้อมูลส่วนตัว (รหัสผ่าน เลขบัตร OTP) ผ่านอีเมล SMS เว็บไซต์ หรือโทรศัพท์ปลอม โดยปลอมตัวเป็นองค์กรที่น่าเชื่อถือ เช่น ธนาคาร ขนส่ง หรือแพลตฟอร์มออนไลน์
+    </p>
+
+    <h3 class="reveal">รูปแบบฟิชชิ่งที่พบบ่อยในไทย</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>รูปแบบ</th><th>ช่องทาง</th><th>ตัวอย่าง</th></tr></thead>
+      <tbody>
+        <tr><td><strong>SMS หลอกกดลิงก์</strong></td><td>ข้อความ SMS</td><td>"พัสดุของคุณถูกระงับ กดลิงก์เพื่อยืนยัน" → ลิงก์ไปเว็บปลอม</td></tr>
+        <tr><td><strong>อีเมลปลอมจากธนาคาร</strong></td><td>Email</td><td>"บัญชีผิดปกติ โปรดยืนยันตัวตนภายใน 24 ชม." → ขอรหัสผ่าน</td></tr>
+        <tr><td><strong>เว็บไซต์ปลอม</strong></td><td>เว็บ</td><td>เว็บล็อกอิน Facebook ปลอม ดูเหมือนจริงทุกอย่างแต่ URL ผิด</td></tr>
+        <tr><td><strong>โทรจาก "ตำรวจ/ศาล"</strong></td><td>โทรศัพท์</td><td>"คุณเกี่ยวข้องกับคดี ให้โอนเงินเพื่อตรวจสอบ"</td></tr>
+        <tr><td><strong>แอดไลน์/DM หลอก</strong></td><td>LINE, IG</td><td>ปลอมเป็นเพื่อน/คนดัง ชวนลงทุน ยืมเงิน</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="reveal">วิธีสังเกตฟิชชิ่ง</h3>
     <ul class="reveal">
-      <li>⚠️ ผู้ส่งใช้อีเมลแปลก เช่น support@g00gle-security.com</li>
-      <li>⚠️ ข้อความเร่งด่วน "บัญชีจะถูกปิดใน 24 ชม."</li>
-      <li>⚠️ URL ไม่ตรงกับเว็บจริง</li>
-      <li>⚠️ ขอข้อมูลรหัสผ่านผ่านอีเมล/SMS</li>
+      <li>⚠️ <strong>URL ผิดปกติ</strong> — ดูโดเมนให้ดี เช่น <code>faceb00k-login.com</code> ไม่ใช่ <code>facebook.com</code></li>
+      <li>⚠️ <strong>ข้อความเร่งด่วน</strong> — "ภายใน 24 ชม.", "ด่วน!", "บัญชีจะถูกปิด"</li>
+      <li>⚠️ <strong>ผู้ส่งแปลก</strong> — เช่น <code>support@scb-security-verify.com</code> (ไม่ใช่โดเมนจริงของ SCB)</li>
+      <li>⚠️ <strong>ขอข้อมูลที่ไม่ควรถาม</strong> — ธนาคารไม่เคยขอรหัสผ่าน/OTP ผ่าน SMS หรืออีเมล</li>
+      <li>⚠️ <strong>ภาษาผิดปกติ</strong> — สะกดผิด ใช้คำแปลก ไวยากรณ์เพี้ยน</li>
+      <li>⚠️ <strong>ลิงก์ไม่ตรง</strong> — Hover ดู URL จริงก่อนคลิก (บนมือถือกดค้างไว้)</li>
     </ul>
 
-    <div class="warn-box reveal"><strong>⚠️ กฎทอง</strong> ไม่มีธนาคารหรือบริษัทใดจะขอรหัสผ่านผ่านอีเมลหรือ SMS — สงสัยเสมอว่าเป็นของปลอม!</div>
+    <div class="warn-box reveal">
+      <strong>🚨 กฎทอง: ไม่มีองค์กรใดขอรหัสผ่านหรือ OTP ผ่านทางอีเมล/SMS/โทรศัพท์</strong>
+      <p style="margin-top:8px;">ถ้าได้รับข้อความแบบนี้ → สงสัยเสมอว่าเป็นของปลอม → ติดต่อองค์กรนั้นโดยตรง (โทรหาเบอร์ที่อยู่หลังบัตร หรือพิมพ์ URL เอง)</p>
+    </div>
 
-    <h2 class="reveal">สรุปบทเรียน</h2>
+    <h2 class="reveal">5. การใช้โซเชียลมีเดียอย่างปลอดภัย</h2>
+    <p class="reveal">
+      โซเชียลมีเดียเป็นส่วนหนึ่งของชีวิตนักเรียน แต่ต้องใช้อย่างระมัดระวัง เพราะข้อมูลที่เผยแพร่ไปแล้วอาจถูกนำไปใช้ในทางที่เป็นอันตราย
+    </p>
+
+    <h3 class="reveal">หลักปฏิบัติ</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>หมวด</th><th>ควรทำ ✅</th><th>ไม่ควรทำ ❌</th></tr></thead>
+      <tbody>
+        <tr><td><strong>โปรไฟล์</strong></td><td>ตั้งค่าเป็น Private เฉพาะเพื่อนเห็น</td><td>เปิด Public ให้ทุกคนเห็นข้อมูลทั้งหมด</td></tr>
+        <tr><td><strong>ข้อมูลส่วนตัว</strong></td><td>ไม่โพสต์เลขบัตร ที่อยู่ ตารางเรียน</td><td>โชว์บัตรนักเรียน เลขห้อง ป้ายทะเบียน</td></tr>
+        <tr><td><strong>ตำแหน่งที่อยู่</strong></td><td>ปิด Location / โพสต์ทีหลังที่ออกจากสถานที่แล้ว</td><td>แชร์ Live Location ว่าอยู่บ้านคนเดียว</td></tr>
+        <tr><td><strong>คนแปลกหน้า</strong></td><td>ไม่รับเพื่อน/ไม่ตอบ DM จากคนไม่รู้จัก</td><td>แชทกับคนแปลกหน้า ส่งรูปส่วนตัวให้</td></tr>
+        <tr><td><strong>Cyberbullying</strong></td><td>Block + แจ้งรายงาน + บอกผู้ใหญ่</td><td>ตอบโต้ด้วยความรุนแรง เก็บกดคนเดียว</td></tr>
+      </tbody>
+    </table>
+
+
+    <h2 class="reveal">6. Digital Footprint — รอยเท้าดิจิทัล</h2>
+    <p class="reveal">
+      <strong>Digital Footprint (รอยเท้าดิจิทัล)</strong> คือร่องรอยที่เราทิ้งไว้บนอินเทอร์เน็ตทุกครั้งที่ใช้งาน ไม่ว่าจะเป็นโพสต์ ความเห็น ภาพถ่าย ประวัติการค้นหา เว็บที่เข้าเยี่ยม สิ่งเหล่านี้ <strong>อาจถูกค้นพบได้ตลอดไป</strong> แม้จะลบไปแล้ว
+    </p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">👣</div><h4>Active Footprint (ตั้งใจทิ้ง)</h4><p>สิ่งที่เราเลือกเผยแพร่เอง เช่น โพสต์ FB, ทวีต, รูปใน IG, วิดีโอ TikTok, ความเห็นในเว็บ</p></div>
+      <div class="concept-card"><div class="icon">🕵️</div><h4>Passive Footprint (ไม่ตั้งใจ)</h4><p>ข้อมูลที่ถูกเก็บโดยที่เราไม่รู้ตัว เช่น IP Address, Cookie, ประวัติการค้นหา, ตำแหน่ง GPS</p></div>
+    </div>
+
+    <div class="info-box reveal">
+      <strong>💭 คิดก่อนโพสต์ — "กฎยาย"</strong>
+      <p style="margin-top:8px;">ก่อนกดส่ง/โพสต์ทุกครั้ง ให้ถามตัวเองว่า: <strong>"ถ้ายาย ครู หรือนายจ้างในอนาคตเห็นสิ่งนี้ ฉันจะรู้สึกอย่างไร?"</strong> ถ้าลังเล → อย่าโพสต์</p>
+    </div>
+
+    <h3 class="reveal">ผลกระทบของ Digital Footprint</h3>
     <ul class="reveal">
-      <li>🛡️ ภัยคุกคามหลัก: มัลแวร์ ฟิชชิ่ง แรนซัมแวร์</li>
-      <li>🔑 รหัสผ่านต้องยาว ซับซ้อน ไม่ซ้ำกัน</li>
-      <li>📱 เปิด 2FA ทุกบัญชี</li>
-      <li>🎣 สังเกตฟิชชิ่ง: URL แปลก ข้อความเร่งด่วน</li>
-      <li>👣 ทุกการกระทำออนไลน์ทิ้งรอยเท้าดิจิทัล</li>
+      <li>🎓 มหาวิทยาลัยต่างประเทศตรวจสอบ Social Media ของผู้สมัครก่อนรับเข้า</li>
+      <li>💼 บริษัท 70% ค้นหาชื่อผู้สมัครงานใน Google/Facebook ก่อนสัมภาษณ์</li>
+      <li>⚖️ โพสต์ที่ผิดกฎหมายหรือหมิ่นประมาท อาจถูกฟ้องร้องได้แม้ลบไปแล้ว</li>
+      <li>🎯 ข้อมูลที่เผยแพร่อาจถูกนำไปใช้โดยมิจฉาชีพ (Social Engineering)</li>
     </ul>
+
+    <h2 class="reveal">7. กฎหมายที่เกี่ยวข้อง</h2>
+    <p class="reveal">นักเรียนควรรู้จักกฎหมายสำคัญเกี่ยวกับการใช้อินเทอร์เน็ตในประเทศไทย:</p>
+    <table class="data-table reveal">
+      <thead><tr><th>กฎหมาย</th><th>ครอบคลุม</th><th>โทษ</th></tr></thead>
+      <tbody>
+        <tr><td><strong>พ.ร.บ. คอมพิวเตอร์ พ.ศ. 2560</strong></td><td>เข้าถึงคอมพิวเตอร์ผู้อื่นโดยไม่ได้รับอนุญาต, เผยแพร่ข้อมูลเท็จ, ส่งต่อ Spam</td><td>จำคุก 1–5 ปี / ปรับสูงสุด 100,000 บาท</td></tr>
+        <tr><td><strong>พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA)</strong></td><td>เก็บ ใช้ เผยแพร่ข้อมูลส่วนบุคคลผู้อื่นโดยไม่ได้รับความยินยอม</td><td>ปรับสูงสุด 5 ล้านบาท</td></tr>
+        <tr><td><strong>ประมวลกฎหมายอาญา ม.326–328</strong></td><td>หมิ่นประมาท ดูหมิ่น ทำให้เสียชื่อเสียงทางออนไลน์</td><td>จำคุก 1–2 ปี / ปรับ 200,000 บาท</td></tr>
+      </tbody>
+    </table>
+
+    <div class="warn-box reveal">
+      <strong>⚠️ ข้อควรจำ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>การแชร์ข่าวปลอม (Fake News) มีความผิดตาม พ.ร.บ. คอมพิวเตอร์</li>
+        <li>การ Bully หรือข่มขู่ผู้อื่นออนไลน์ ผิดกฎหมาย แม้เป็นเด็ก</li>
+        <li>การถ่ายรูป/วิดีโอผู้อื่นเผยแพร่โดยไม่ได้รับอนุญาต ผิด PDPA</li>
+        <li>การใช้ซอฟต์แวร์เถื่อน/แฮ็กบัญชีผู้อื่น มีโทษทางอาญา</li>
+      </ul>
+    </div>
+
+    <h2 class="reveal">8. สรุปบทเรียน</h2>
+    <div class="info-box reveal">
+      <strong>📝 สรุปสาระสำคัญ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>🦠 มัลแวร์มีหลายชนิด: ไวรัส, เวิร์ม, โทรจัน, แรนซัมแวร์, สปายแวร์</li>
+        <li>🔑 รหัสผ่านต้อง: ยาว 12+ ตัว, ผสม 4 ประเภท, ไม่ซ้ำกัน, ใช้ Password Manager</li>
+        <li>📱 เปิด 2FA ทุกบัญชี โดยเฉพาะอีเมล ธนาคาร Social Media</li>
+        <li>🎣 สังเกตฟิชชิ่ง: URL แปลก, ข้อความเร่งด่วน, ขอรหัสผ่าน/OTP</li>
+        <li>📱 ใช้ Social Media อย่างระวัง: Private โปรไฟล์, ไม่โพสต์ข้อมูลส่วนตัว</li>
+        <li>👣 Digital Footprint อยู่ตลอดไป — คิดก่อนโพสต์!</li>
+        <li>⚖️ พ.ร.บ. คอมพิวเตอร์ + PDPA คุ้มครองและลงโทษ</li>
+      </ul>
+    </div>
+
+    <!-- กิจกรรมท้ายบท -->
+    <h2 class="reveal">📝 กิจกรรมท้ายบท</h2>
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 1: ตรวจสอบรหัสผ่าน</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>เขียนรหัสผ่านตัวอย่าง 3 ชุด (อย่าใช้ของจริง) แล้วให้คะแนนความแข็งแรง พร้อมเหตุผล</li>
+        <li>สร้าง Passphrase 1 ชุดที่จำง่ายแต่เดาไม่ได้ (ใช้ภาษาไทยผสมได้)</li>
+        <li>ไปที่เว็บ <code>haveibeenpwned.com</code> แล้วตรวจสอบว่าอีเมลของคุณเคยถูกรั่วหรือไม่</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 2: จำแนกฟิชชิ่ง</strong>
+      <p style="margin-top:8px;">พิจารณาข้อความต่อไปนี้ว่าเป็นฟิชชิ่งหรือไม่ อธิบายเหตุผล:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>SMS: "คุณมีพัสดุรอรับ กดลิงก์ https://tracking-th.info/parcel123"</li>
+        <li>อีเมลจาก no-reply@google.com แจ้งว่ามีคนพยายาม login บัญชีจากต่างประเทศ</li>
+        <li>LINE จากเพื่อน: "ช่วยโอนเงิน 500 บาทให้หน่อย จะคืนพรุ่งนี้ โอนพร้อมเพย์ 09x-xxx-xxxx"</li>
+        <li>อีเมลจาก support@faceb00k-security.com: "บัญชีจะถูกปิด กรุณายืนยันรหัสผ่าน"</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 3: ตรวจสอบ Digital Footprint ตัวเอง</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>ค้นหาชื่อ-นามสกุลตัวเองใน Google — พบข้อมูลอะไรบ้าง?</li>
+        <li>เปิดดู Privacy Settings ของ Social Media ที่ใช้ — ตั้งค่าเป็น Private หรือยัง?</li>
+        <li>ย้อนดูโพสต์เก่า ๆ ของตัวเอง — มีอะไรที่ควรลบหรือไม่?</li>
+        <li>เขียนสรุป 5 บรรทัด: "ฉันจะปรับพฤติกรรมออนไลน์อย่างไรหลังเรียนบทนี้"</li>
+      </ol>
+    </div>
 
     <div class="lesson-nav">
       <a href="lesson4.html">← บทที่ 4: ข้อมูลดิจิทัล</a>

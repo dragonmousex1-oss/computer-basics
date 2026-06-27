@@ -13,67 +13,315 @@
   </style>
 </head>
 <body>
-  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <nav class="navbar" id="navbar"><div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg><span>CompLearn</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#lessons">บทเรียน</a></li>
+      <li><a href="../index.html#topics">หัวข้อ</a></li>
+      <li><a href="../index.html#about">เกี่ยวกับ</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div></nav>
   <div class="progress-bar-wrap"><div id="readProgress"></div></div>
 
   <div class="lesson-hero">
     <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
     <div class="lesson-badge badge-blue">💻 บทที่ 1 · ฮาร์ดแวร์</div>
     <h1>ฮาร์ดแวร์<br>คอมพิวเตอร์</h1>
-    <p class="lead">เรียนรู้ส่วนประกอบทางกายภาพทั้งหมดของคอมพิวเตอร์ ตั้งแต่ชิ้นส่วนภายในไปจนถึงอุปกรณ์ต่อพ่วงภายนอก</p>
+    <p class="lead">เรียนรู้ส่วนประกอบทางกายภาพทั้งหมดของคอมพิวเตอร์
+      ตั้งแต่ชิ้นส่วนภายในไปจนถึงอุปกรณ์ต่อพ่วงภายนอก</p>
   </div>
 
   <div class="lesson-body">
-    <h2 class="reveal">ฮาร์ดแวร์คืออะไร?</h2>
-    <p class="reveal"><strong>ฮาร์ดแวร์ (Hardware)</strong> หมายถึง ส่วนประกอบทางกายภาพของคอมพิวเตอร์ที่สามารถจับต้องได้ มองเห็นได้ด้วยตาเปล่า ตัวอย่างเช่น จอภาพ แป้นพิมพ์ เมาส์ และชิ้นส่วนภายในตัวเครื่อง</p>
-    <p class="reveal">ฮาร์ดแวร์แตกต่างจาก <strong>ซอฟต์แวร์ (Software)</strong> ตรงที่ซอฟต์แวร์เป็นโปรแกรมหรือชุดคำสั่งที่ไม่มีตัวตนทางกายภาพ</p>
 
-    <div class="info-box reveal"><strong>💡 จำง่าย ๆ</strong> ฮาร์ดแวร์ = สิ่งที่จับต้องได้ (Hard = แข็ง) · ซอฟต์แวร์ = สิ่งที่จับต้องไม่ได้ (Soft = อ่อน/นามธรรม)</div>
 
-    <h2 class="reveal">ส่วนประกอบหลักของคอมพิวเตอร์</h2>
-    <h3 class="reveal">1. หน่วยประมวลผลกลาง (CPU)</h3>
-    <p class="reveal"><strong>CPU (Central Processing Unit)</strong> หรือ "สมองของคอมพิวเตอร์" เป็นชิปที่ทำหน้าที่คำนวณและประมวลผลทุกอย่าง ความเร็ว CPU วัดด้วยหน่วย <strong>GHz</strong> และมีหลาย <strong>คอร์ (Core)</strong></p>
-
-    <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">⚡</div><h4>ความเร็วสัญญาณนาฬิกา</h4><p>วัดเป็น GHz บอกว่า CPU ทำงานได้กี่รอบต่อวินาที</p></div>
-      <div class="concept-card"><div class="icon">🔲</div><h4>จำนวนคอร์ (Core)</h4><p>ยิ่งมีคอร์มาก ยิ่งทำงานพร้อมกันได้มาก</p></div>
-      <div class="concept-card"><div class="icon">📦</div><h4>แคช (Cache)</h4><p>หน่วยความจำขนาดเล็กที่เร็วมากอยู่ใน CPU</p></div>
-      <div class="concept-card"><div class="icon">🌡️</div><h4>ความร้อน (TDP)</h4><p>CPU ที่ทำงานหนักจะร้อน จึงต้องมีพัดลมระบายความร้อน</p></div>
+    <!-- จุดประสงค์การเรียนรู้ -->
+    <div class="info-box reveal">
+      <strong>🎯 จุดประสงค์การเรียนรู้ (Learning Objectives)</strong>
+      เมื่อเรียนจบบทนี้ ผู้เรียนจะสามารถ:
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>อธิบายความหมายและความแตกต่างระหว่างฮาร์ดแวร์กับซอฟต์แวร์ได้</li>
+        <li>ระบุส่วนประกอบหลักของคอมพิวเตอร์ (CPU, RAM, Storage, Motherboard, GPU) พร้อมอธิบายหน้าที่ได้</li>
+        <li>จำแนกอุปกรณ์ Input และ Output พร้อมยกตัวอย่างได้อย่างน้อย 5 ชนิด</li>
+        <li>เปรียบเทียบข้อดีข้อเสียระหว่าง HDD และ SSD ได้</li>
+        <li>อธิบายความสัมพันธ์ระหว่างส่วนประกอบต่าง ๆ ในระบบคอมพิวเตอร์ได้</li>
+      </ol>
     </div>
 
-    <h3 class="reveal">2. หน่วยความจำหลัก (RAM)</h3>
-    <p class="reveal"><strong>RAM (Random Access Memory)</strong> คือหน่วยความจำชั่วคราวที่ใช้เก็บข้อมูลและโปรแกรมที่กำลังทำงานอยู่ เมื่อปิดเครื่องข้อมูลจะหายไป</p>
-    <div class="info-box reveal"><strong>🎓 เปรียบเทียบ</strong> RAM เหมือน "โต๊ะทำงาน" — โต๊ะกว้างวางของได้เยอะ | ฮาร์ดดิสก์เหมือน "ตู้เก็บของ" — เก็บได้เยอะแต่ต้องเดินไปหยิบ</div>
+    <div class="tip-box reveal">
+      <strong>📋 สิ่งที่ควรรู้ก่อนเรียน (Prerequisites)</strong>
+      ไม่จำเป็นต้องมีพื้นฐานมาก่อน บทนี้เหมาะสำหรับผู้เริ่มต้นที่ใช้คอมพิวเตอร์หรือสมาร์ทโฟนเป็นประจำ
+    </div>
 
-    <h3 class="reveal">3. อุปกรณ์เก็บข้อมูล (Storage)</h3>
+    <h2 class="reveal">1. ฮาร์ดแวร์คืออะไร?</h2>
+    <p class="reveal">
+      <strong>ฮาร์ดแวร์ (Hardware)</strong> หมายถึง ส่วนประกอบทางกายภาพของคอมพิวเตอร์ที่สามารถจับต้องได้ มองเห็นได้ด้วยตาเปล่า ไม่ว่าจะเป็นชิ้นส่วนภายในตัวเครื่อง เช่น ซีพียู แรม ฮาร์ดดิสก์ หรืออุปกรณ์ภายนอก เช่น จอภาพ คีย์บอร์ด เมาส์ ลำโพง
+    </p>
+    <p class="reveal">
+      ฮาร์ดแวร์แตกต่างจาก <strong>ซอฟต์แวร์ (Software)</strong> ซึ่งเป็นชุดคำสั่งหรือโปรแกรมที่ไม่มีตัวตนทางกายภาพ ทั้งสองส่วนทำงานร่วมกัน — ฮาร์ดแวร์ทำงานไม่ได้หากปราศจากซอฟต์แวร์ และซอฟต์แวร์ก็ไม่สามารถทำงานได้หากไม่มีฮาร์ดแวร์รองรับ
+    </p>
+
+
+    <div class="info-box reveal">
+      <strong>💡 จำง่าย ๆ</strong>
+      ฮาร์ดแวร์ = สิ่งที่จับต้องได้ (Hard = แข็ง) · ซอฟต์แวร์ = สิ่งที่จับต้องไม่ได้ (Soft = อ่อน/นามธรรม)
+    </div>
+
+    <h3 class="reveal">การจำแนกฮาร์ดแวร์ตามหน้าที่</h3>
+    <p class="reveal">เราสามารถจำแนกฮาร์ดแวร์ได้เป็น 4 กลุ่มหลักตามหน้าที่การทำงาน:</p>
     <table class="data-table reveal">
-      <thead><tr><th>ประเภท</th><th>ชื่อเต็ม</th><th>ความเร็ว</th><th>ราคา</th></tr></thead>
+      <thead><tr><th>กลุ่ม</th><th>หน้าที่</th><th>ตัวอย่าง</th></tr></thead>
       <tbody>
-        <tr><td><strong>HDD</strong></td><td>Hard Disk Drive</td><td>100–200 MB/s</td><td>ถูก</td></tr>
-        <tr><td><strong>SSD</strong></td><td>Solid State Drive</td><td>500–7,000 MB/s</td><td>แพงกว่า</td></tr>
+        <tr><td><strong>หน่วยรับเข้า (Input)</strong></td><td>รับข้อมูลจากผู้ใช้เข้าสู่ระบบ</td><td>คีย์บอร์ด เมาส์ ไมโครโฟน สแกนเนอร์</td></tr>
+        <tr><td><strong>หน่วยประมวลผล (Processing)</strong></td><td>ประมวลผลข้อมูลตามคำสั่ง</td><td>CPU, GPU</td></tr>
+        <tr><td><strong>หน่วยเก็บข้อมูล (Storage)</strong></td><td>จดจำข้อมูลทั้งชั่วคราวและถาวร</td><td>RAM, HDD, SSD, Flash Drive</td></tr>
+        <tr><td><strong>หน่วยแสดงผล (Output)</strong></td><td>แสดงผลลัพธ์ให้ผู้ใช้รับรู้</td><td>จอภาพ ลำโพง เครื่องพิมพ์</td></tr>
       </tbody>
     </table>
 
-    <h3 class="reveal">4. เมนบอร์ด (Motherboard)</h3>
-    <p class="reveal">แผงวงจรหลักที่เชื่อมต่อชิ้นส่วนทั้งหมดเข้าด้วยกัน</p>
+    <h2 class="reveal">2. หน่วยประมวลผลกลาง (CPU)</h2>
+    <p class="reveal">
+      <strong>CPU (Central Processing Unit)</strong> หรือ "สมองของคอมพิวเตอร์" เป็นชิปขนาดเล็กที่ทำหน้าที่คำนวณ ตัดสินใจ และประมวลผลทุกคำสั่งที่เราสั่งให้คอมพิวเตอร์ทำ ไม่ว่าจะเป็นการพิมพ์ข้อความ ดูวิดีโอ หรือเล่นเกม
+    </p>
+    <p class="reveal">
+      CPU ทำงานเป็นวงจรซ้ำ ๆ ที่เรียกว่า <strong>Machine Cycle</strong> ประกอบด้วย 4 ขั้นตอน:
+    </p>
+    <ol class="reveal">
+      <li><strong>Fetch (รับคำสั่ง)</strong> — ดึงคำสั่งจากหน่วยความจำมาอ่าน</li>
+      <li><strong>Decode (ถอดรหัส)</strong> — แปลคำสั่งให้เข้าใจว่าต้องทำอะไร</li>
+      <li><strong>Execute (ประมวลผล)</strong> — ดำเนินการตามคำสั่ง เช่น บวกเลข</li>
+      <li><strong>Store (เก็บผลลัพธ์)</strong> — บันทึกผลลัพธ์กลับไปยังหน่วยความจำ</li>
+    </ol>
 
-    <h3 class="reveal">5. การ์ดแสดงผล (GPU)</h3>
-    <p class="reveal"><strong>GPU</strong> ทำหน้าที่ประมวลผลภาพและวิดีโอ มีความสามารถในการประมวลผลแบบขนานสูงมาก</p>
 
-    <h2 class="reveal">อุปกรณ์ Input และ Output</h2>
+    <h3 class="reveal">คุณสมบัติสำคัญของ CPU</h3>
     <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">⌨️</div><h4>อุปกรณ์ Input</h4><p>ส่งข้อมูลเข้าคอมพิวเตอร์ เช่น แป้นพิมพ์ เมาส์ ไมโครโฟน กล้อง</p></div>
-      <div class="concept-card"><div class="icon">🖥️</div><h4>อุปกรณ์ Output</h4><p>ส่งผลลัพธ์ออกมา เช่น จอภาพ ลำโพง เครื่องพิมพ์</p></div>
+      <div class="concept-card"><div class="icon">⚡</div><h4>ความเร็วสัญญาณนาฬิกา (Clock Speed)</h4><p>วัดเป็น GHz (กิกะเฮิรตซ์) บอกว่า CPU ทำงานได้กี่พันล้านรอบต่อวินาที เช่น 3.5 GHz = 3,500 ล้านรอบ/วินาที ยิ่งสูงยิ่งเร็ว</p></div>
+      <div class="concept-card"><div class="icon">🔲</div><h4>จำนวนคอร์ (Core)</h4><p>คอร์คือหน่วยประมวลผลย่อยที่ทำงานอิสระ Dual-core (2), Quad-core (4), Octa-core (8) ยิ่งมากยิ่ง Multitask ได้ดี</p></div>
+      <div class="concept-card"><div class="icon">📦</div><h4>แคช (Cache Memory)</h4><p>หน่วยความจำขนาดเล็ก (KB-MB) ที่เร็วที่สุดในระบบ อยู่ภายใน CPU ใช้เก็บข้อมูลที่ใช้บ่อยเพื่อไม่ต้องไปดึงจาก RAM ทุกครั้ง มี 3 ระดับ: L1 (เร็วสุด), L2, L3</p></div>
+      <div class="concept-card"><div class="icon">🌡️</div><h4>พลังงานความร้อน (TDP)</h4><p>CPU ทำงานหนักจะร้อนมาก จึงต้องมีระบบระบายความร้อน (Cooling) เช่น พัดลม (Fan), แผ่นกระจายความร้อน (Heatsink), หรือระบบน้ำ (Liquid Cooling)</p></div>
     </div>
 
-    <h2 class="reveal">สรุปบทเรียน</h2>
+    <h3 class="reveal">ผู้ผลิต CPU รายใหญ่</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ผู้ผลิต</th><th>ซีรีส์ยอดนิยม</th><th>ใช้กับอุปกรณ์</th><th>จุดเด่น</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Intel</strong></td><td>Core i3, i5, i7, i9</td><td>PC, แล็บท็อป</td><td>ใช้งานหลากหลาย มีมานาน</td></tr>
+        <tr><td><strong>AMD</strong></td><td>Ryzen 3, 5, 7, 9</td><td>PC, แล็บท็อป</td><td>คุ้มค่า หลายคอร์</td></tr>
+        <tr><td><strong>Apple</strong></td><td>M1, M2, M3, M4</td><td>Mac, iPad</td><td>ประหยัดพลังงาน แรงมาก</td></tr>
+        <tr><td><strong>Qualcomm</strong></td><td>Snapdragon</td><td>มือถือ, แท็บเล็ต</td><td>ออกแบบสำหรับมือถือ</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">3. หน่วยความจำหลัก (RAM)</h2>
+    <p class="reveal">
+      <strong>RAM (Random Access Memory)</strong> คือหน่วยความจำชั่วคราวที่ทำหน้าที่เก็บข้อมูลและโปรแกรมที่กำลังใช้งานอยู่ในขณะนั้น เมื่อ CPU ต้องการข้อมูล มันจะดึงจาก RAM ซึ่งเร็วกว่าฮาร์ดดิสก์หลายร้อยเท่า
+    </p>
+    <p class="reveal">
+      <strong>ข้อสำคัญ:</strong> เมื่อปิดเครื่องหรือไฟดับ ข้อมูลใน RAM จะ <strong>หายไปทันที</strong> ทั้งหมด (เรียกว่า Volatile Memory) ดังนั้นจึงต้องมีอุปกรณ์เก็บข้อมูลถาวรอย่าง HDD/SSD ด้วย
+    </p>
+
+
+    <div class="info-box reveal">
+      <strong>🎓 เปรียบเทียบให้เข้าใจง่าย</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li><strong>RAM</strong> เหมือน "โต๊ะทำงาน" — ยิ่งโต๊ะกว้าง ยิ่งวางเอกสารได้เยอะ ทำงานได้สะดวก</li>
+        <li><strong>HDD/SSD</strong> เหมือน "ตู้เก็บเอกสาร" — เก็บได้มากแต่ต้องเดินไปหยิบทุกครั้ง</li>
+        <li><strong>CPU</strong> เหมือน "สมองของคนทำงาน" — รับข้อมูลจากโต๊ะมาคิดแล้วทำ</li>
+      </ul>
+    </div>
+
+    <h3 class="reveal">RAM ปัจจุบันมีกี่ประเภท?</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ประเภท</th><th>ปี</th><th>ความเร็ว</th><th>ใช้กับ</th></tr></thead>
+      <tbody>
+        <tr><td><strong>DDR4</strong></td><td>2014–ปัจจุบัน</td><td>2133–3200 MHz</td><td>PC/แล็บท็อปส่วนใหญ่</td></tr>
+        <tr><td><strong>DDR5</strong></td><td>2021–ปัจจุบัน</td><td>4800–8400 MHz</td><td>PC รุ่นใหม่</td></tr>
+        <tr><td><strong>LPDDR5</strong></td><td>2020–ปัจจุบัน</td><td>6400 MHz</td><td>มือถือ แล็บท็อปบาง</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="reveal">RAM ขนาดเท่าไหร่ถึงพอ?</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ขนาด RAM</th><th>เหมาะกับการใช้งาน</th></tr></thead>
+      <tbody>
+        <tr><td>4 GB</td><td>ใช้งานเบา ๆ เช่น ท่องเว็บ พิมพ์งาน (อาจช้าในปัจจุบัน)</td></tr>
+        <tr><td>8 GB</td><td>ใช้งานทั่วไป เรียน ทำรายงาน ดูวิดีโอ</td></tr>
+        <tr><td>16 GB</td><td>ตัดต่อวิดีโอ เล่นเกม เปิดหลายแอปพร้อมกัน</td></tr>
+        <tr><td>32 GB ขึ้นไป</td><td>งานมืออาชีพ เช่น 3D Rendering, ฐานข้อมูลขนาดใหญ่</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">4. อุปกรณ์เก็บข้อมูล (Storage)</h2>
+    <p class="reveal">
+      อุปกรณ์เก็บข้อมูลทำหน้าที่ <strong>บันทึกข้อมูลอย่างถาวร</strong> แม้ปิดเครื่องแล้วข้อมูลก็ยังคงอยู่ (Non-volatile Memory) ใช้เก็บไฟล์ โปรแกรม ระบบปฏิบัติการ รูปภาพ และวิดีโอ
+    </p>
+
+
+    <h3 class="reveal">เปรียบเทียบ HDD กับ SSD</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>คุณสมบัติ</th><th>HDD (Hard Disk Drive)</th><th>SSD (Solid State Drive)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>หลักการทำงาน</strong></td><td>จานแม่เหล็กหมุนด้วยมอเตอร์</td><td>ชิปหน่วยความจำแฟลช (ไม่มีชิ้นส่วนเคลื่อนไหว)</td></tr>
+        <tr><td><strong>ความเร็วอ่าน/เขียน</strong></td><td>100–200 MB/s</td><td>500–7,000 MB/s (NVMe)</td></tr>
+        <tr><td><strong>ความทนทาน</strong></td><td>เสี่ยงเสียหายจากแรงกระแทก</td><td>ทนทานกว่ามาก ไม่กลัวแรงสั่น</td></tr>
+        <tr><td><strong>เสียง</strong></td><td>มีเสียงหมุนของจาน</td><td>เงียบสนิท</td></tr>
+        <tr><td><strong>ราคา/GB</strong></td><td>ถูกกว่า (~0.5 บาท/GB)</td><td>แพงกว่า (~2-5 บาท/GB)</td></tr>
+        <tr><td><strong>ความจุยอดนิยม</strong></td><td>1–4 TB</td><td>256 GB – 2 TB</td></tr>
+        <tr><td><strong>เหมาะกับ</strong></td><td>เก็บไฟล์จำนวนมาก (วิดีโอ ภาพถ่าย)</td><td>ติดตั้ง OS และแอป ให้เปิดเครื่องเร็ว</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip-box reveal">
+      <strong>💡 เคล็ดลับ: ใช้ทั้งคู่!</strong>
+      หลายคนเลือกใช้ <strong>SSD ขนาดเล็ก (256–512 GB)</strong> สำหรับติดตั้ง Windows และแอปหลัก + <strong>HDD ขนาดใหญ่ (1–2 TB)</strong> สำหรับเก็บไฟล์วิดีโอ ภาพ เกม — ได้ทั้งความเร็วและความจุ!
+    </div>
+
+    <h3 class="reveal">อุปกรณ์เก็บข้อมูลแบบพกพา</h3>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">💾</div><h4>Flash Drive (USB Drive)</h4><p>ขนาดเล็กเสียบ USB ใช้งานง่าย ความจุ 8–256 GB เหมาะพกพาไฟล์ระหว่างเครื่อง</p></div>
+      <div class="concept-card"><div class="icon">💳</div><h4>SD Card / Micro SD</h4><p>การ์ดบาง ๆ ใช้ในกล้อง มือถือ โดรน ความจุ 32–1,024 GB</p></div>
+      <div class="concept-card"><div class="icon">💿</div><h4>External HDD/SSD</h4><p>ฮาร์ดดิสก์/SSD ในกล่องพกพา เชื่อมต่อ USB สำรองข้อมูลสะดวก</p></div>
+      <div class="concept-card"><div class="icon">☁️</div><h4>Cloud Storage</h4><p>เก็บไฟล์บนอินเทอร์เน็ต เช่น Google Drive, iCloud, OneDrive เข้าถึงได้ทุกที่</p></div>
+    </div>
+
+    <h2 class="reveal">5. เมนบอร์ด (Motherboard)</h2>
+    <p class="reveal">
+      <strong>เมนบอร์ด (Motherboard)</strong> หรือ "แผงวงจรหลัก" เป็นแผงวงจรพิมพ์ (PCB) ขนาดใหญ่ที่ทำหน้าที่เป็น <strong>"ศูนย์กลางเชื่อมต่อ"</strong> ของชิ้นส่วนทุกอย่าง ทั้ง CPU, RAM, การ์ดจอ, SSD, พอร์ต USB, พอร์ตเครือข่าย ล้วนเสียบเข้ากับเมนบอร์ด
+    </p>
+    <p class="reveal">ส่วนประกอบหลักบนเมนบอร์ด ได้แก่:</p>
     <ul class="reveal">
-      <li>🧠 <strong>CPU</strong> — สมองของคอมพิวเตอร์</li>
-      <li>💾 <strong>RAM</strong> — หน่วยความจำชั่วคราว</li>
-      <li>💿 <strong>Storage</strong> — เก็บข้อมูลถาวร</li>
-      <li>🔌 <strong>Motherboard</strong> — เชื่อมทุกอย่างเข้าด้วยกัน</li>
-      <li>🎨 <strong>GPU</strong> — ประมวลผลภาพ</li>
+      <li><strong>ซ็อกเก็ต CPU</strong> — ช่องเสียบ CPU ซึ่งต้องตรงรุ่นกัน</li>
+      <li><strong>สล็อต RAM</strong> — ช่องเสียบแรม (มักมี 2–4 ช่อง)</li>
+      <li><strong>สล็อต PCIe</strong> — ช่องเสียบการ์ดจอ, การ์ดเสียง, การ์ด Wi-Fi</li>
+      <li><strong>ช่อง M.2 / SATA</strong> — เชื่อมต่อ SSD / HDD</li>
+      <li><strong>ชิปเซ็ต (Chipset)</strong> — ควบคุมการสื่อสารระหว่างชิ้นส่วนต่าง ๆ</li>
+      <li><strong>BIOS/UEFI</strong> — โปรแกรมแรกที่ทำงานเมื่อเปิดเครื่อง</li>
     </ul>
+
+
+    <h2 class="reveal">6. การ์ดแสดงผล (GPU)</h2>
+    <p class="reveal">
+      <strong>GPU (Graphics Processing Unit)</strong> หรือ "การ์ดจอ" ทำหน้าที่ประมวลผลภาพกราฟิก วิดีโอ และแอนิเมชันเพื่อแสดงผลบนจอภาพ GPU มีจุดเด่นคือมี <strong>คอร์ประมวลผลหลายพันตัว</strong> ทำให้สามารถคำนวณข้อมูลจำนวนมากพร้อมกัน (Parallel Processing)
+    </p>
+    <p class="reveal">ปัจจุบัน GPU ไม่ได้ใช้แค่เล่นเกม แต่ยังนำไปใช้ใน:</p>
+    <ul class="reveal">
+      <li>🎮 เกม 3D และ VR (Virtual Reality)</li>
+      <li>🎬 ตัดต่อวิดีโอและ 3D Rendering</li>
+      <li>🤖 ปัญญาประดิษฐ์ (AI) และ Machine Learning</li>
+      <li>⛏️ การขุดคริปโทเคอร์เรนซี (Cryptocurrency Mining)</li>
+    </ul>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🟢</div><h4>NVIDIA</h4><p>ซีรีส์ GeForce RTX สำหรับเกม, Quadro/RTX สำหรับงานมืออาชีพ, H100 สำหรับ AI</p></div>
+      <div class="concept-card"><div class="icon">🔴</div><h4>AMD</h4><p>ซีรีส์ Radeon RX สำหรับเกม คุ้มค่าราคา</p></div>
+      <div class="concept-card"><div class="icon">🔵</div><h4>Intel</h4><p>Intel Arc เริ่มผลิตการ์ดจอแยก + Intel UHD ในตัว CPU</p></div>
+      <div class="concept-card"><div class="icon">⚪</div><h4>Integrated GPU</h4><p>GPU ในตัว CPU เช่น Intel UHD, AMD Vega เพียงพอสำหรับงานทั่วไป ไม่ต้องซื้อการ์ดจอแยก</p></div>
+    </div>
+
+    <h2 class="reveal">7. อุปกรณ์ Input (รับเข้า)</h2>
+    <p class="reveal">
+      <strong>อุปกรณ์ Input</strong> คืออุปกรณ์ที่ทำหน้าที่ส่งข้อมูลจากผู้ใช้หรือสิ่งแวดล้อมเข้าสู่คอมพิวเตอร์เพื่อนำไปประมวลผล
+    </p>
+    <table class="data-table reveal">
+      <thead><tr><th>อุปกรณ์</th><th>หน้าที่</th><th>ตัวอย่างการใช้งาน</th></tr></thead>
+      <tbody>
+        <tr><td>⌨️ แป้นพิมพ์ (Keyboard)</td><td>พิมพ์ตัวอักษรและคำสั่ง</td><td>พิมพ์รายงาน แชท เขียนโค้ด</td></tr>
+        <tr><td>🖱️ เมาส์ (Mouse)</td><td>ชี้ตำแหน่งและคลิก</td><td>เลือกไฟล์ วาดภาพ เล่นเกม</td></tr>
+        <tr><td>🎤 ไมโครโฟน (Microphone)</td><td>รับเสียง</td><td>สนทนาออนไลน์ อัดเสียง สั่งงาน AI</td></tr>
+        <tr><td>📷 กล้อง (Webcam)</td><td>จับภาพวิดีโอ</td><td>ประชุมออนไลน์ สแกนใบหน้า</td></tr>
+        <tr><td>📱 หน้าจอสัมผัส (Touchscreen)</td><td>รับการแตะ ลาก ซูม</td><td>ใช้งานมือถือ แท็บเล็ต</td></tr>
+        <tr><td>🎮 จอยสติก/เกมแพด</td><td>ควบคุมในเกม</td><td>เล่นเกมคอนโซล เกม PC</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">8. อุปกรณ์ Output (ส่งออก)</h2>
+    <p class="reveal">
+      <strong>อุปกรณ์ Output</strong> ทำหน้าที่แสดงผลลัพธ์จากการประมวลผลของคอมพิวเตอร์ออกมาในรูปแบบที่มนุษย์สามารถรับรู้ได้ ไม่ว่าจะเป็นภาพ เสียง หรือกระดาษ
+    </p>
+    <table class="data-table reveal">
+      <thead><tr><th>อุปกรณ์</th><th>หน้าที่</th><th>เทคโนโลยี</th></tr></thead>
+      <tbody>
+        <tr><td>🖥️ จอภาพ (Monitor)</td><td>แสดงภาพและวิดีโอ</td><td>LCD, LED, OLED, IPS</td></tr>
+        <tr><td>🔊 ลำโพง (Speaker)</td><td>ส่งเสียง</td><td>2.1, 5.1, Soundbar, Bluetooth</td></tr>
+        <tr><td>🖨️ เครื่องพิมพ์ (Printer)</td><td>พิมพ์ลงกระดาษ</td><td>Inkjet, Laser, 3D Printer</td></tr>
+        <tr><td>🎧 หูฟัง (Headphone)</td><td>ส่งเสียงส่วนตัว</td><td>Wired, Bluetooth, ANC</td></tr>
+        <tr><td>📽️ โปรเจกเตอร์</td><td>ฉายภาพขนาดใหญ่</td><td>DLP, LCD, Laser</td></tr>
+      </tbody>
+    </table>
+
+
+    <div class="tip-box reveal">
+      <strong>🔄 อุปกรณ์ที่ทำหน้าที่ทั้ง Input และ Output</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li><strong>Touch Screen</strong> — รับการสัมผัส (Input) + แสดงภาพ (Output)</li>
+        <li><strong>เครื่องพิมพ์มัลติฟังก์ชัน</strong> — สแกน (Input) + พิมพ์ (Output)</li>
+        <li><strong>หูฟังพร้อมไมค์</strong> — รับเสียง (Input) + ส่งเสียง (Output)</li>
+        <li><strong>VR Headset</strong> — ติดตาม (Input) + แสดงผล 3D (Output)</li>
+      </ul>
+    </div>
+
+    <h2 class="reveal">9. พอร์ตเชื่อมต่อ (Ports & Connectors)</h2>
+    <p class="reveal">พอร์ตคือช่องทางเชื่อมต่ออุปกรณ์ภายนอกกับคอมพิวเตอร์ มีหลายประเภท:</p>
+    <table class="data-table reveal">
+      <thead><tr><th>พอร์ต</th><th>ใช้เชื่อมต่อ</th><th>ความเร็ว</th></tr></thead>
+      <tbody>
+        <tr><td><strong>USB-A</strong></td><td>เมาส์ คีย์บอร์ด Flash Drive</td><td>USB 3.0: 5 Gbps</td></tr>
+        <tr><td><strong>USB-C</strong></td><td>ชาร์จ ส่งข้อมูล ต่อจอ (อเนกประสงค์)</td><td>USB4: 40 Gbps</td></tr>
+        <tr><td><strong>HDMI</strong></td><td>จอภาพ TV โปรเจกเตอร์</td><td>HDMI 2.1: 48 Gbps</td></tr>
+        <tr><td><strong>3.5mm Audio Jack</strong></td><td>หูฟัง ลำโพง ไมค์</td><td>สัญญาณอนาล็อก</td></tr>
+        <tr><td><strong>Ethernet (RJ-45)</strong></td><td>สาย LAN เชื่อมเครือข่าย</td><td>1–10 Gbps</td></tr>
+        <tr><td><strong>Thunderbolt 4</strong></td><td>จอ 4K ข้อมูลเร็วสุด ชาร์จไฟ</td><td>40 Gbps</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">10. สรุปบทเรียน</h2>
+    <div class="info-box reveal">
+      <strong>📝 สรุปสาระสำคัญ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>🧠 <strong>CPU</strong> — สมองของคอมพิวเตอร์ ประมวลผลทุกคำสั่ง</li>
+        <li>💾 <strong>RAM</strong> — หน่วยความจำชั่วคราว เก็บสิ่งที่กำลังทำงาน</li>
+        <li>💿 <strong>HDD/SSD</strong> — เก็บข้อมูลถาวร SSD เร็วกว่า HDD</li>
+        <li>🔌 <strong>Motherboard</strong> — ศูนย์กลางเชื่อมต่อทุกชิ้นส่วน</li>
+        <li>🎨 <strong>GPU</strong> — ประมวลผลกราฟิก มีหลายพันคอร์</li>
+        <li>⌨️ <strong>Input</strong> — ส่งข้อมูลเข้า (คีย์บอร์ด เมาส์ กล้อง)</li>
+        <li>🖥️ <strong>Output</strong> — แสดงผลออก (จอ ลำโพง เครื่องพิมพ์)</li>
+      </ul>
+    </div>
+
+    <!-- กิจกรรมท้ายบท -->
+    <h2 class="reveal">📝 กิจกรรมท้ายบท</h2>
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 1: สำรวจคอมพิวเตอร์ของตัวเอง</strong>
+      <p style="margin-top:8px;">ลองหาข้อมูลคอมพิวเตอร์หรือมือถือที่ใช้อยู่ แล้วตอบคำถามต่อไปนี้:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>CPU ของเครื่องคุณชื่อรุ่นอะไร? มีกี่คอร์? ความเร็วเท่าไหร่?</li>
+        <li>RAM มีขนาดกี่ GB?</li>
+        <li>ใช้ HDD หรือ SSD? ความจุเท่าไหร่?</li>
+        <li>มีพอร์ตอะไรบ้าง? (นับดูด้านข้างเครื่อง)</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 2: จำแนก Input/Output</strong>
+      <p style="margin-top:8px;">จงจำแนกอุปกรณ์ต่อไปนี้ว่าเป็น Input, Output หรือทั้งสองอย่าง:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>สแกนเนอร์ลายนิ้วมือ</li>
+        <li>โปรเจกเตอร์</li>
+        <li>แท็บเล็ตวาดภาพ (Pen Tablet)</li>
+        <li>แว่น VR (Meta Quest)</li>
+        <li>เซ็นเซอร์อุณหภูมิ</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 3: คิดวิเคราะห์</strong>
+      <p style="margin-top:8px;">ถ้าคุณจะซื้อคอมพิวเตอร์ใหม่สำหรับทำรายงาน ดูวิดีโอ และเล่นเกมเบา ๆ คุณจะเลือกสเปกอย่างไร? อธิบายเหตุผลสำหรับ CPU, RAM และ Storage ที่เลือก</p>
+    </div>
 
     <div class="lesson-nav">
       <a href="../index.html">← กลับหน้าหลัก</a>

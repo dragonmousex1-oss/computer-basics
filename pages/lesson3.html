@@ -13,68 +13,273 @@
   </style>
 </head>
 <body>
-  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <nav class="navbar" id="navbar"><div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg><span>CompLearn</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#lessons">บทเรียน</a></li>
+      <li><a href="../index.html#topics">หัวข้อ</a></li>
+      <li><a href="../index.html#about">เกี่ยวกับ</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div></nav>
   <div class="progress-bar-wrap"><div id="readProgress"></div></div>
 
   <div class="lesson-hero">
     <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
     <div class="lesson-badge badge-green">🌐 บทที่ 3 · เครือข่าย</div>
     <h1>อินเทอร์เน็ต<br>และเครือข่าย</h1>
-    <p class="lead">ค้นพบว่าอินเทอร์เน็ตทำงานอย่างไร ตั้งแต่สายเคเบิลใต้ทะเลไปจนถึงหน้าเว็บที่แสดงบนจอของคุณ</p>
+    <p class="lead">ค้นพบว่าอินเทอร์เน็ตทำงานอย่างไร ตั้งแต่สายเคเบิลใต้ทะเล
+      ไปจนถึงหน้าเว็บที่แสดงบนจอของคุณ</p>
   </div>
 
   <div class="lesson-body">
-    <h2 class="reveal">เครือข่ายคอมพิวเตอร์คืออะไร?</h2>
-    <p class="reveal"><strong>เครือข่ายคอมพิวเตอร์</strong> คือการเชื่อมต่ออุปกรณ์ตั้งแต่ 2 เครื่องขึ้นไปเพื่อแบ่งปันข้อมูล</p>
 
-    <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">🏠</div><h4>LAN</h4><p>เครือข่ายพื้นที่เล็ก เช่น บ้าน โรงเรียน</p></div>
-      <div class="concept-card"><div class="icon">🌍</div><h4>WAN</h4><p>เครือข่ายระยะไกล ครอบคลุมทั่วโลก</p></div>
-      <div class="concept-card"><div class="icon">📶</div><h4>Wi-Fi</h4><p>เครือข่ายไร้สาย ใช้คลื่นวิทยุ</p></div>
-      <div class="concept-card"><div class="icon">🏙️</div><h4>MAN</h4><p>เครือข่ายระดับเมือง</p></div>
+
+    <!-- จุดประสงค์การเรียนรู้ -->
+    <div class="info-box reveal">
+      <strong>🎯 จุดประสงค์การเรียนรู้ (Learning Objectives)</strong>
+      เมื่อเรียนจบบทนี้ ผู้เรียนจะสามารถ:
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>อธิบายความหมายของเครือข่ายคอมพิวเตอร์และจำแนกประเภท (LAN, MAN, WAN) ได้</li>
+        <li>อธิบายหน้าที่ของ IP Address และความแตกต่างระหว่าง IPv4 กับ IPv6 ได้</li>
+        <li>อธิบายขั้นตอนการทำงานของอินเทอร์เน็ตเมื่อเปิดเว็บไซต์ได้</li>
+        <li>ระบุโปรโตคอลสำคัญ (HTTP, DNS, FTP, SMTP) พร้อมอธิบายหน้าที่ได้</li>
+        <li>อธิบายหลักการทำงานของ Wi-Fi และเปรียบเทียบ 2.4 GHz กับ 5 GHz ได้</li>
+        <li>เข้าใจหลักการเบื้องต้นของ Cloud Computing ได้</li>
+      </ol>
     </div>
 
-    <h2 class="reveal">IP Address คืออะไร?</h2>
-    <p class="reveal"><strong>IP Address</strong> คือหมายเลขประจำตัวของอุปกรณ์ในเครือข่าย เหมือน "ที่อยู่บ้าน"</p>
+    <div class="tip-box reveal">
+      <strong>📋 สิ่งที่ควรรู้ก่อนเรียน</strong>
+      ควรเข้าใจพื้นฐานฮาร์ดแวร์และซอฟต์แวร์จากบทที่ 1–2 มาก่อน
+    </div>
 
+    <h2 class="reveal">1. เครือข่ายคอมพิวเตอร์คืออะไร?</h2>
+    <p class="reveal">
+      <strong>เครือข่ายคอมพิวเตอร์ (Computer Network)</strong> คือการเชื่อมต่ออุปกรณ์คอมพิวเตอร์ตั้งแต่ 2 เครื่องขึ้นไปเข้าด้วยกัน เพื่อให้สามารถ <strong>รับส่งข้อมูล (Data)</strong> แบ่งปันทรัพยากร (เครื่องพิมพ์ อินเทอร์เน็ต) และสื่อสารกันได้
+    </p>
+    <p class="reveal">
+      ลองนึกภาพ: ถ้าคอมพิวเตอร์แต่ละเครื่องคือ "บ้าน" เครือข่ายก็คือ "ถนน" ที่เชื่อมบ้านต่าง ๆ เข้าด้วยกัน ทำให้คนในบ้านส่งจดหมาย (ข้อมูล) ถึงกันได้
+    </p>
+
+    <h3 class="reveal">ประเภทของเครือข่ายตามขนาดพื้นที่</h3>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🏠</div><h4>PAN (Personal Area Network)</h4><p>เครือข่ายส่วนบุคคล ระยะ 1–10 เมตร เช่น Bluetooth เชื่อมมือถือกับหูฟังไร้สาย AirDrop ส่งไฟล์ระหว่าง iPhone</p></div>
+      <div class="concept-card"><div class="icon">🏫</div><h4>LAN (Local Area Network)</h4><p>เครือข่ายภายในอาคาร/พื้นที่เล็ก เช่น Wi-Fi บ้าน ห้องคอมพิวเตอร์โรงเรียน ออฟฟิศ ระยะ ~100 เมตร</p></div>
+      <div class="concept-card"><div class="icon">🏙️</div><h4>MAN (Metropolitan Area Network)</h4><p>เครือข่ายระดับเมือง เชื่อม LAN หลายแห่งในเมืองเดียวกัน เช่น ระบบ Internet ของมหาวิทยาลัยหลายวิทยาเขต</p></div>
+      <div class="concept-card"><div class="icon">🌍</div><h4>WAN (Wide Area Network)</h4><p>เครือข่ายระยะไกลมาก ครอบคลุมหลายประเทศหรือทั่วโลก อินเทอร์เน็ตคือ WAN ที่ใหญ่ที่สุดในโลก</p></div>
+    </div>
+
+    <h3 class="reveal">อุปกรณ์สำคัญในเครือข่าย</h3>
     <table class="data-table reveal">
-      <thead><tr><th>ประเภท</th><th>ตัวอย่าง</th><th>จำนวนที่รองรับ</th></tr></thead>
+      <thead><tr><th>อุปกรณ์</th><th>หน้าที่</th><th>ตัวอย่างใช้งาน</th></tr></thead>
       <tbody>
-        <tr><td><strong>IPv4</strong></td><td>192.168.1.1</td><td>~4.3 พันล้าน</td></tr>
-        <tr><td><strong>IPv6</strong></td><td>2001:0db8::1</td><td>340 ล้านล้านล้านล้าน</td></tr>
+        <tr><td><strong>Router (เราเตอร์)</strong></td><td>เชื่อมต่อเครือข่ายต่าง ๆ เข้าด้วยกัน กำหนดเส้นทางส่งข้อมูล</td><td>เราเตอร์ Wi-Fi ที่บ้าน เชื่อมบ้านเข้ากับอินเทอร์เน็ต</td></tr>
+        <tr><td><strong>Switch (สวิตช์)</strong></td><td>เชื่อมอุปกรณ์หลายตัวใน LAN เดียวกัน ส่งข้อมูลไปยังปลายทางที่ถูกต้อง</td><td>สวิตช์ในห้อง Server เชื่อมคอมฯ 48 เครื่อง</td></tr>
+        <tr><td><strong>Modem (โมเด็ม)</strong></td><td>แปลงสัญญาณจาก ISP (สายโทรศัพท์/ใยแก้ว) ให้เป็นสัญญาณดิจิทัล</td><td>โมเด็มไฟเบอร์จาก True/AIS/3BB</td></tr>
+        <tr><td><strong>Access Point (AP)</strong></td><td>กระจายสัญญาณ Wi-Fi ให้อุปกรณ์ไร้สายเชื่อมต่อ</td><td>ตัวกระจาย Wi-Fi ตามห้างสรรพสินค้า</td></tr>
+        <tr><td><strong>Firewall (ไฟร์วอลล์)</strong></td><td>กรองข้อมูลที่เข้าออกเครือข่าย ป้องกันภัยคุกคาม</td><td>กันแฮ็กเกอร์เข้าเครือข่ายบริษัท</td></tr>
       </tbody>
     </table>
 
-    <h2 class="reveal">อินเทอร์เน็ตทำงานอย่างไร?</h2>
+
+    <h2 class="reveal">2. IP Address คืออะไร?</h2>
+    <p class="reveal">
+      <strong>IP Address (Internet Protocol Address)</strong> คือหมายเลขประจำตัวของอุปกรณ์แต่ละเครื่องในเครือข่าย ทำหน้าที่เหมือน <strong>"ที่อยู่บ้าน"</strong> บอกว่าข้อมูลควรส่งไปยังเครื่องไหน ทุกอุปกรณ์ที่เชื่อมต่ออินเทอร์เน็ตจะมี IP Address ไม่ซ้ำกัน
+    </p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>คุณสมบัติ</th><th>IPv4</th><th>IPv6</th></tr></thead>
+      <tbody>
+        <tr><td><strong>รูปแบบ</strong></td><td>ตัวเลข 4 ชุด คั่นด้วยจุด</td><td>เลขฐาน 16 คั่นด้วย :</td></tr>
+        <tr><td><strong>ตัวอย่าง</strong></td><td>192.168.1.1</td><td>2001:0db8:85a3::8a2e:0370:7334</td></tr>
+        <tr><td><strong>ความยาว</strong></td><td>32 บิต</td><td>128 บิต</td></tr>
+        <tr><td><strong>จำนวนที่รองรับ</strong></td><td>~4.3 พันล้าน (หมดแล้ว!)</td><td>~340 ล้านล้านล้านล้าน</td></tr>
+        <tr><td><strong>สถานะ</strong></td><td>ยังใช้อยู่มากที่สุด</td><td>ค่อย ๆ เปลี่ยนมาใช้มากขึ้น</td></tr>
+      </tbody>
+    </table>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🌍</div><h4>IP สาธารณะ (Public IP)</h4><p>IP ที่มองเห็นบนอินเทอร์เน็ต ได้จาก ISP (ผู้ให้บริการอินเทอร์เน็ต) เช่น 203.154.xx.xx ใช้ติดต่อกับเว็บไซต์ภายนอก</p></div>
+      <div class="concept-card"><div class="icon">🏠</div><h4>IP ส่วนตัว (Private IP)</h4><p>IP ที่ใช้ภายในเครือข่ายบ้าน/ออฟฟิศเท่านั้น มองไม่เห็นจากภายนอก เช่น 192.168.1.x, 10.0.0.x Router จะแปลงเป็น Public IP ก่อนออกอินเทอร์เน็ต (NAT)</p></div>
+    </div>
+
+    <h2 class="reveal">3. อินเทอร์เน็ตทำงานอย่างไร?</h2>
+    <p class="reveal">
+      <strong>อินเทอร์เน็ต (Internet)</strong> คือเครือข่ายของเครือข่าย — เป็นการเชื่อมต่อเครือข่ายคอมพิวเตอร์หลายล้านเครือข่ายทั่วโลกเข้าด้วยกันด้วยสายเคเบิลใต้ทะเล สายใยแก้วนำแสง และดาวเทียม
+    </p>
+
+    <h3 class="reveal">เมื่อพิมพ์ www.google.com เกิดอะไรขึ้น?</h3>
     <ol class="reveal">
-      <li><strong>DNS Lookup</strong> — ถามว่า google.com มี IP อะไร</li>
-      <li><strong>TCP Connection</strong> — สร้างการเชื่อมต่อ</li>
-      <li><strong>HTTP Request</strong> — ส่งคำขอ</li>
-      <li><strong>Server Response</strong> — ส่งไฟล์กลับมา</li>
-      <li><strong>Render</strong> — แสดงเป็นหน้าเว็บ</li>
+      <li><strong>DNS Lookup</strong> — เบราว์เซอร์ถามเซิร์ฟเวอร์ DNS: "google.com มี IP อะไร?" คำตอบ: 142.250.196.78</li>
+      <li><strong>TCP Handshake</strong> — คอมของเราสร้างการเชื่อมต่อกับเซิร์ฟเวอร์ Google (จับมือ 3 ครั้ง: SYN → SYN-ACK → ACK)</li>
+      <li><strong>TLS/SSL</strong> — เข้ารหัสการเชื่อมต่อให้ปลอดภัย (ไอคอนกุญแจ 🔒 ใน URL)</li>
+      <li><strong>HTTP Request</strong> — เบราว์เซอร์ส่งคำขอ: "ขอหน้าเว็บหลักของ google.com หน่อย"</li>
+      <li><strong>Server Processing</strong> — เซิร์ฟเวอร์ Google ประมวลผลคำขอ</li>
+      <li><strong>HTTP Response</strong> — เซิร์ฟเวอร์ส่งไฟล์ HTML, CSS, JavaScript, รูปภาพกลับมา</li>
+      <li><strong>Browser Render</strong> — เบราว์เซอร์แปลงไฟล์เหล่านั้นเป็นหน้าเว็บสวยงามที่เห็นบนจอ</li>
     </ol>
 
-    <h2 class="reveal">โปรโตคอลสำคัญ</h2>
+    <div class="info-box reveal">
+      <strong>⚡ ทั้ง 7 ขั้นตอนเกิดขึ้นในเวลาไม่ถึง 1 วินาที!</strong>
+      ข้อมูลเดินทางด้วยความเร็วใกล้เคียงแสง ผ่านสายใยแก้วนำแสงและเราเตอร์หลายสิบตัวข้ามทวีป
+    </div>
+
+
+    <h2 class="reveal">4. DNS — สมุดโทรศัพท์ของอินเทอร์เน็ต</h2>
+    <p class="reveal">
+      <strong>DNS (Domain Name System)</strong> ทำหน้าที่แปลง "ชื่อโดเมน" ที่มนุษย์จำง่าย (เช่น google.com) ให้เป็น "IP Address" ที่คอมพิวเตอร์เข้าใจ (เช่น 142.250.196.78) เหมือนสมุดโทรศัพท์ที่แปลงชื่อคนเป็นเบอร์โทร
+    </p>
+
+    <h3 class="reveal">โครงสร้างชื่อโดเมน</h3>
+    <p class="reveal">ชื่อโดเมนประกอบด้วยหลายส่วน อ่านจากขวาไปซ้าย:</p>
     <table class="data-table reveal">
-      <thead><tr><th>โปรโตคอล</th><th>ใช้สำหรับ</th></tr></thead>
+      <thead><tr><th>ส่วน</th><th>ตัวอย่าง</th><th>ความหมาย</th></tr></thead>
       <tbody>
-        <tr><td><strong>HTTP/HTTPS</strong></td><td>รับส่งข้อมูลเว็บไซต์</td></tr>
-        <tr><td><strong>DNS</strong></td><td>แปลงชื่อโดเมนเป็น IP</td></tr>
-        <tr><td><strong>FTP</strong></td><td>โอนไฟล์ระหว่างเครื่อง</td></tr>
-        <tr><td><strong>SMTP/POP3</strong></td><td>ส่งและรับอีเมล</td></tr>
+        <tr><td><strong>TLD (Top-Level Domain)</strong></td><td>.com, .org, .th, .edu</td><td>ระดับสูงสุด บอกประเภทหรือประเทศ</td></tr>
+        <tr><td><strong>Second-Level Domain</strong></td><td>google, facebook, kku</td><td>ชื่อองค์กร/เว็บไซต์</td></tr>
+        <tr><td><strong>Subdomain</strong></td><td>www, mail, drive</td><td>ส่วนย่อยของเว็บไซต์</td></tr>
+      </tbody>
+    </table>
+    <p class="reveal">ตัวอย่าง: <code>mail.google.com</code> → subdomain = mail, domain = google, TLD = .com</p>
+
+    <h2 class="reveal">5. โปรโตคอลสำคัญ</h2>
+    <p class="reveal">
+      <strong>โปรโตคอล (Protocol)</strong> คือกฎหรือข้อตกลงที่กำหนดวิธีการสื่อสารระหว่างอุปกรณ์ เหมือน "ภาษากลาง" ที่ทุกเครื่องต้องพูดเหมือนกันจึงจะเข้าใจกัน
+    </p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>โปรโตคอล</th><th>ชื่อเต็ม</th><th>หน้าที่</th><th>พอร์ต</th></tr></thead>
+      <tbody>
+        <tr><td><strong>HTTP</strong></td><td>HyperText Transfer Protocol</td><td>ส่งหน้าเว็บ (ไม่เข้ารหัส)</td><td>80</td></tr>
+        <tr><td><strong>HTTPS</strong></td><td>HTTP Secure</td><td>ส่งหน้าเว็บ + เข้ารหัส (ปลอดภัย)</td><td>443</td></tr>
+        <tr><td><strong>DNS</strong></td><td>Domain Name System</td><td>แปลงชื่อโดเมน → IP</td><td>53</td></tr>
+        <tr><td><strong>FTP</strong></td><td>File Transfer Protocol</td><td>อัปโหลด/ดาวน์โหลดไฟล์</td><td>21</td></tr>
+        <tr><td><strong>SMTP</strong></td><td>Simple Mail Transfer Protocol</td><td>ส่งอีเมล</td><td>25/587</td></tr>
+        <tr><td><strong>POP3/IMAP</strong></td><td>Post Office / Internet Message Access</td><td>รับอีเมล</td><td>110/143</td></tr>
+        <tr><td><strong>TCP</strong></td><td>Transmission Control Protocol</td><td>ส่งข้อมูลแบบเชื่อถือได้ ตรวจสอบครบถ้วน</td><td>—</td></tr>
+        <tr><td><strong>UDP</strong></td><td>User Datagram Protocol</td><td>ส่งข้อมูลเร็วมาก ไม่ตรวจสอบ (เหมาะ Streaming/เกม)</td><td>—</td></tr>
       </tbody>
     </table>
 
-    <div class="tip-box reveal"><strong>🔐 ควรตั้งรหัส Wi-Fi อย่างไร?</strong> ใช้ WPA3/WPA2 · ตั้งรหัสยาวและซับซ้อน · เปลี่ยนรหัสทุก 6 เดือน</div>
+    <div class="info-box reveal">
+      <strong>🔒 HTTP vs HTTPS</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li><strong>HTTP</strong> — ข้อมูลส่งเป็นข้อความธรรมดา ใครก็อ่านได้ (ไม่ปลอดภัย)</li>
+        <li><strong>HTTPS</strong> — ข้อมูลถูกเข้ารหัส (Encrypted) ใครดักฟังก็อ่านไม่ออก (ปลอดภัย)</li>
+        <li>สังเกตได้จากไอคอน 🔒 หน้า URL ในเบราว์เซอร์ — ถ้ามีแสดงว่าเว็บนั้นใช้ HTTPS</li>
+      </ul>
+    </div>
 
-    <h2 class="reveal">สรุปบทเรียน</h2>
-    <ul class="reveal">
-      <li>🌐 เครือข่ายคือการเชื่อมต่ออุปกรณ์เพื่อแบ่งปันข้อมูล</li>
-      <li>🏷️ IP Address คือที่อยู่ของอุปกรณ์ในเครือข่าย</li>
-      <li>🔗 DNS แปลงชื่อโดเมนเป็น IP Address</li>
-      <li>📡 Wi-Fi ใช้คลื่นวิทยุในการเชื่อมต่อไร้สาย</li>
-      <li>☁️ Cloud คือบริการคอมพิวเตอร์ผ่านอินเทอร์เน็ต</li>
-    </ul>
+
+    <h2 class="reveal">6. Wi-Fi — เครือข่ายไร้สาย</h2>
+    <p class="reveal">
+      <strong>Wi-Fi (Wireless Fidelity)</strong> คือเทคโนโลยีเครือข่ายไร้สายที่ใช้คลื่นวิทยุส่งข้อมูลแทนสายเคเบิล ทำให้อุปกรณ์ต่าง ๆ (มือถือ แล็บท็อป แท็บเล็ต) เชื่อมต่อเครือข่ายได้สะดวกโดยไม่ต้องเสียบสาย
+    </p>
+
+    <h3 class="reveal">เปรียบเทียบย่านความถี่</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>คุณสมบัติ</th><th>2.4 GHz</th><th>5 GHz</th><th>6 GHz (Wi-Fi 6E/7)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>ระยะทาง</strong></td><td>ไกล (~70 ม.)</td><td>ใกล้ (~35 ม.)</td><td>ใกล้มาก (~20 ม.)</td></tr>
+        <tr><td><strong>ทะลุกำแพง</strong></td><td>✅ ดี</td><td>⚠️ ปานกลาง</td><td>❌ ไม่ค่อยดี</td></tr>
+        <tr><td><strong>ความเร็ว</strong></td><td>ช้ากว่า (~300 Mbps)</td><td>เร็ว (~1.7 Gbps)</td><td>เร็วมาก (~9.6 Gbps)</td></tr>
+        <tr><td><strong>การรบกวน</strong></td><td>สูง (ไมโครเวฟ Bluetooth)</td><td>ต่ำ</td><td>ต่ำมาก</td></tr>
+        <tr><td><strong>เหมาะกับ</strong></td><td>ท่องเว็บ ห้องไกล</td><td>สตรีม 4K เกมออนไลน์</td><td>VR/AR งาน Real-time</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="reveal">มาตรฐาน Wi-Fi ที่ควรรู้</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ชื่อเรียก</th><th>มาตรฐาน</th><th>ปี</th><th>ความเร็วสูงสุด</th></tr></thead>
+      <tbody>
+        <tr><td>Wi-Fi 4</td><td>802.11n</td><td>2009</td><td>600 Mbps</td></tr>
+        <tr><td>Wi-Fi 5</td><td>802.11ac</td><td>2014</td><td>3.5 Gbps</td></tr>
+        <tr><td>Wi-Fi 6</td><td>802.11ax</td><td>2020</td><td>9.6 Gbps</td></tr>
+        <tr><td>Wi-Fi 7</td><td>802.11be</td><td>2024</td><td>46 Gbps</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip-box reveal">
+      <strong>🔐 ตั้งค่า Wi-Fi บ้านให้ปลอดภัย</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>ใช้การเข้ารหัส <strong>WPA3</strong> (หรืออย่างน้อย WPA2)</li>
+        <li>ตั้งรหัสผ่าน 12 ตัวขึ้นไป ผสมตัวอักษรและตัวเลข</li>
+        <li>เปลี่ยนชื่อ Wi-Fi ไม่ให้บอกยี่ห้อเราเตอร์หรือที่อยู่</li>
+        <li>เปลี่ยนรหัสผ่าน Admin ของเราเตอร์ (อย่าใช้ admin/admin!)</li>
+        <li>อัปเดต Firmware เราเตอร์เป็นประจำ</li>
+      </ul>
+    </div>
+
+    <h2 class="reveal">7. ISP — ผู้ให้บริการอินเทอร์เน็ต</h2>
+    <p class="reveal">
+      <strong>ISP (Internet Service Provider)</strong> คือบริษัทที่ให้บริการเชื่อมต่ออินเทอร์เน็ต ในประเทศไทยที่รู้จักกันดี เช่น AIS Fibre, True Online, 3BB, NT (TOT เดิม) ISP ทำหน้าที่ต่อสายจากเครือข่ายหลัก (Backbone) มายังบ้านเรา
+    </p>
+
+    <h3 class="reveal">ประเภทการเชื่อมต่อ</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ประเภท</th><th>ตัวนำ</th><th>ความเร็ว</th><th>เหมาะกับ</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Fiber Optic (ไฟเบอร์)</strong></td><td>สายใยแก้วนำแสง</td><td>100 Mbps – 10 Gbps</td><td>บ้าน/ออฟฟิศ ดีที่สุด</td></tr>
+        <tr><td><strong>4G/5G Mobile</strong></td><td>คลื่นวิทยุ</td><td>50 – 2,000 Mbps</td><td>มือถือ/พกพา</td></tr>
+        <tr><td><strong>DSL</strong></td><td>สายโทรศัพท์ (ทองแดง)</td><td>5 – 100 Mbps</td><td>พื้นที่ไม่มีไฟเบอร์</td></tr>
+        <tr><td><strong>Satellite</strong></td><td>ดาวเทียม</td><td>25 – 200 Mbps</td><td>พื้นที่ห่างไกลมาก</td></tr>
+      </tbody>
+    </table>
+
+
+    <h2 class="reveal">8. Cloud Computing — คลาวด์คอมพิวติ้ง</h2>
+    <p class="reveal">
+      <strong>Cloud Computing</strong> คือการใช้บริการคอมพิวเตอร์ (เก็บข้อมูล ประมวลผล รันโปรแกรม) ผ่านอินเทอร์เน็ต แทนที่จะทำทุกอย่างบนเครื่องตัวเอง เหมือนการ "เช่า" คอมพิวเตอร์ขนาดใหญ่ที่อยู่ไกลออกไป
+    </p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">☁️</div><h4>Cloud Storage</h4><p>เก็บไฟล์บน Internet เข้าถึงได้ทุกที่ เช่น Google Drive, iCloud, OneDrive, Dropbox</p></div>
+      <div class="concept-card"><div class="icon">🎬</div><h4>Cloud Streaming</h4><p>ดูหนัง/ฟังเพลงผ่าน Internet โดยไม่ต้องดาวน์โหลดเก็บ เช่น Netflix, Spotify, YouTube</p></div>
+      <div class="concept-card"><div class="icon">🎮</div><h4>Cloud Gaming</h4><p>เล่นเกมหนัก ๆ ผ่าน Internet โดยเซิร์ฟเวอร์ประมวลผลแทน เช่น GeForce NOW, Xbox Cloud</p></div>
+      <div class="concept-card"><div class="icon">💼</div><h4>Cloud Office</h4><p>ทำงานเอกสาร/สไลด์ออนไลน์ ทำงานร่วมกันได้ เช่น Google Workspace, Microsoft 365</p></div>
+    </div>
+
+    <h2 class="reveal">9. สรุปบทเรียน</h2>
+    <div class="info-box reveal">
+      <strong>📝 สรุปสาระสำคัญ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>🌐 เครือข่าย = การเชื่อมต่ออุปกรณ์เพื่อแบ่งปันข้อมูล (PAN → LAN → MAN → WAN)</li>
+        <li>🏷️ IP Address = ที่อยู่ของอุปกรณ์ (IPv4 กำลังหมด → เปลี่ยนเป็น IPv6)</li>
+        <li>📖 DNS = สมุดโทรศัพท์ แปลงชื่อเว็บเป็น IP</li>
+        <li>🔐 HTTPS = HTTP + การเข้ารหัส (ปลอดภัย)</li>
+        <li>📡 Wi-Fi = เครือข่ายไร้สาย 2.4/5/6 GHz</li>
+        <li>🏢 ISP = ผู้ให้บริการอินเทอร์เน็ต (AIS, True, 3BB)</li>
+        <li>☁️ Cloud = ใช้บริการคอมพิวเตอร์ผ่านอินเทอร์เน็ต</li>
+      </ul>
+    </div>
+
+    <!-- กิจกรรมท้ายบท -->
+    <h2 class="reveal">📝 กิจกรรมท้ายบท</h2>
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 1: ตรวจสอบเครือข่ายของตัวเอง</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>เปิดเบราว์เซอร์ไปที่ <code>whatismyipaddress.com</code> — IP สาธารณะของคุณคือเท่าไหร่? เป็น IPv4 หรือ IPv6?</li>
+        <li>ดูว่า Wi-Fi ที่เชื่อมต่ออยู่ใช้ย่านความถี่ 2.4 GHz หรือ 5 GHz?</li>
+        <li>ISP ที่บ้านคุณคืออะไร? ใช้ Fiber หรือ Mobile?</li>
+        <li>ลองเปิดเว็บไซต์แล้วสังเกตว่ามีไอคอน 🔒 หน้า URL หรือไม่?</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 2: ลำดับเหตุการณ์</strong>
+      <p style="margin-top:8px;">จงเรียงลำดับขั้นตอนที่เกิดขึ้นเมื่อเปิดเว็บไซต์ให้ถูกต้อง:</p>
+      <p style="margin-top:4px;">A) เบราว์เซอร์แสดงหน้าเว็บ &nbsp; B) DNS แปลงชื่อเป็น IP &nbsp; C) เซิร์ฟเวอร์ส่ง HTML กลับมา &nbsp; D) TCP สร้างการเชื่อมต่อ &nbsp; E) เบราว์เซอร์ส่ง HTTP Request</p>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 3: วิเคราะห์สถานการณ์</strong>
+      <p style="margin-top:8px;">ถ้าเพื่อนบ้านขอรหัส Wi-Fi ของบ้านคุณ คุณควรทำอย่างไร? ให้อธิบายข้อดี/ข้อเสีย และแนะนำวิธีที่ปลอดภัย (อย่างน้อย 5 บรรทัด)</p>
+    </div>
 
     <div class="lesson-nav">
       <a href="lesson2.html">← บทที่ 2: ซอฟต์แวร์</a>

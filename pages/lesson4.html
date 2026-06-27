@@ -13,69 +13,309 @@
   </style>
 </head>
 <body>
-  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <nav class="navbar" id="navbar"><div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg><span>CompLearn</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#lessons">บทเรียน</a></li>
+      <li><a href="../index.html#topics">หัวข้อ</a></li>
+      <li><a href="../index.html#about">เกี่ยวกับ</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div></nav>
   <div class="progress-bar-wrap"><div id="readProgress"></div></div>
 
   <div class="lesson-hero">
     <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
     <div class="lesson-badge badge-orange">📊 บทที่ 4 · ข้อมูลดิจิทัล</div>
     <h1>ข้อมูลและ<br>การประมวลผล</h1>
-    <p class="lead">ทำความเข้าใจว่าคอมพิวเตอร์เก็บและประมวลผลข้อมูลอย่างไร ตั้งแต่เลข 0 กับ 1 ไปจนถึงรูปภาพและวิดีโอ</p>
+    <p class="lead">ทำความเข้าใจว่าคอมพิวเตอร์เก็บและประมวลผลข้อมูลอย่างไร
+      ตั้งแต่เลข 0 กับ 1 ไปจนถึงรูปภาพ เสียง และวิดีโอ</p>
   </div>
 
   <div class="lesson-body">
-    <h2 class="reveal">คอมพิวเตอร์เข้าใจแค่ 0 กับ 1</h2>
-    <p class="reveal">คอมพิวเตอร์ทำงานด้วยกระแสไฟฟ้าที่มีเพียง 2 สถานะ: <strong>มีไฟ (1)</strong> กับ <strong>ไม่มีไฟ (0)</strong> ข้อมูลทุกอย่างถูกแปลงเป็น 0 และ 1</p>
 
-    <div class="info-box reveal"><strong>🔢 เลขฐานสอง (Binary)</strong> ใช้เพียง 2 ตัวเลข 0 กับ 1 · เลข 5 ในฐานสิบ = 101 ในฐานสอง</div>
 
-    <h2 class="reveal">หน่วยวัดข้อมูล</h2>
+    <!-- จุดประสงค์การเรียนรู้ -->
+    <div class="info-box reveal">
+      <strong>🎯 จุดประสงค์การเรียนรู้ (Learning Objectives)</strong>
+      เมื่อเรียนจบบทนี้ ผู้เรียนจะสามารถ:
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>อธิบายได้ว่าทำไมคอมพิวเตอร์จึงใช้ระบบเลขฐานสอง (Binary)</li>
+        <li>แปลงเลขฐานสิบเป็นฐานสองและกลับกันได้</li>
+        <li>ระบุหน่วยวัดข้อมูล (Bit, Byte, KB, MB, GB, TB) และเปรียบเทียบขนาดได้</li>
+        <li>อธิบายระบบรหัส ASCII และ Unicode ได้</li>
+        <li>อธิบายหลักการเก็บภาพดิจิทัล (พิกเซล, RGB) และเสียงดิจิทัลได้</li>
+        <li>เปรียบเทียบการบีบอัดข้อมูลแบบ Lossless กับ Lossy ได้</li>
+      </ol>
+    </div>
+
+    <div class="tip-box reveal">
+      <strong>📋 สิ่งที่ควรรู้ก่อนเรียน</strong>
+      ควรรู้จักเลขฐานสิบ (0–9) และการหาร/คูณพื้นฐาน รวมถึงเข้าใจว่าคอมพิวเตอร์ทำงานด้วยไฟฟ้า (จากบทที่ 1)
+    </div>
+
+    <h2 class="reveal">1. ทำไมคอมพิวเตอร์จึงใช้แค่ 0 กับ 1?</h2>
+    <p class="reveal">
+      คอมพิวเตอร์ทำงานด้วย <strong>วงจรอิเล็กทรอนิกส์</strong> ซึ่งมีเพียง 2 สถานะที่ชัดเจน:
+    </p>
+    <ul class="reveal">
+      <li><strong>มีกระแสไฟฟ้าไหล (ON)</strong> → แทนด้วยเลข <strong>1</strong></li>
+      <li><strong>ไม่มีกระแสไฟฟ้าไหล (OFF)</strong> → แทนด้วยเลข <strong>0</strong></li>
+    </ul>
+    <p class="reveal">
+      การใช้ 2 สถานะทำให้ตรวจจับข้อผิดพลาดได้ง่ายมาก ผิดกับถ้าใช้ 10 ระดับแรงดัน (0–9) ซึ่งสัญญาณจะสับสนง่ายกว่า ข้อมูลทุกอย่าง — ตัวเลข ตัวหนังสือ รูปภาพ เสียง วิดีโอ — ล้วนถูกแปลงเป็นลำดับของ 0 และ 1 ทั้งสิ้น
+    </p>
+
+    <div class="info-box reveal">
+      <strong>💡 เปรียบเทียบ</strong>
+      ลองนึกถึงสวิตช์ไฟ — มันมีแค่ 2 สถานะ: เปิด (1) กับ ปิด (0) คอมพิวเตอร์มีสวิตช์แบบนี้ <strong>หลายพันล้านตัว</strong> (ทรานซิสเตอร์) อยู่ภายใน CPU ชิปเดียว!
+    </div>
+
+    <h2 class="reveal">2. เลขฐานสอง (Binary Number System)</h2>
+    <p class="reveal">
+      <strong>เลขฐานสอง (Binary)</strong> ใช้เพียง 2 สัญลักษณ์คือ <strong>0</strong> และ <strong>1</strong> (ต่างจากเลขฐานสิบที่ใช้ 0–9) แต่ละตำแหน่งมีค่าเป็น <strong>เลขยกกำลังของ 2</strong>
+    </p>
+
+    <h3 class="reveal">ค่าประจำตำแหน่ง (Place Value)</h3>
     <table class="data-table reveal">
-      <thead><tr><th>หน่วย</th><th>ขนาด</th><th>ตัวอย่าง</th></tr></thead>
+      <thead><tr><th>ตำแหน่ง (จากขวา)</th><th>7</th><th>6</th><th>5</th><th>4</th><th>3</th><th>2</th><th>1</th><th>0</th></tr></thead>
       <tbody>
-        <tr><td><strong>1 Bit</strong></td><td>0 หรือ 1</td><td>ค่าจริง/เท็จ 1 ค่า</td></tr>
-        <tr><td><strong>1 Byte</strong></td><td>8 Bits</td><td>ตัวอักษร 1 ตัว</td></tr>
-        <tr><td><strong>1 KB</strong></td><td>1,024 Bytes</td><td>ข้อความ 1 ย่อหน้า</td></tr>
-        <tr><td><strong>1 MB</strong></td><td>1,024 KB</td><td>รูปถ่าย 1 รูป</td></tr>
-        <tr><td><strong>1 GB</strong></td><td>1,024 MB</td><td>ภาพยนตร์ 1 เรื่อง</td></tr>
-        <tr><td><strong>1 TB</strong></td><td>1,024 GB</td><td>ภาพยนตร์ ~500 เรื่อง</td></tr>
+        <tr><td><strong>ค่า</strong></td><td>128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td></tr>
+        <tr><td><strong>2 ยกกำลัง</strong></td><td>2⁷</td><td>2⁶</td><td>2⁵</td><td>2⁴</td><td>2³</td><td>2²</td><td>2¹</td><td>2⁰</td></tr>
       </tbody>
     </table>
 
-    <h2 class="reveal">การแปลงเลขฐานสิบเป็นฐานสอง</h2>
-    <p class="reveal"><strong>ตัวอย่าง: แปลงเลข 13</strong> → หารด้วย 2 ซ้ำ ๆ อ่านเศษจากล่างขึ้นบน</p>
-    <ul class="reveal">
-      <li>13 ÷ 2 = 6 เศษ <strong>1</strong></li>
-      <li>6 ÷ 2 = 3 เศษ <strong>0</strong></li>
-      <li>3 ÷ 2 = 1 เศษ <strong>1</strong></li>
-      <li>1 ÷ 2 = 0 เศษ <strong>1</strong></li>
-    </ul>
-    <p class="reveal">ผลลัพธ์: <strong>13₁₀ = 1101₂</strong></p>
+    <h3 class="reveal">วิธีแปลงเลขฐานสิบ → ฐานสอง</h3>
+    <p class="reveal"><strong>วิธี: หารด้วย 2 ซ้ำ ๆ แล้วเก็บเศษ อ่านจากล่างขึ้นบน</strong></p>
+    <p class="reveal"><strong>ตัวอย่าง: แปลงเลข 25 เป็นฐานสอง</strong></p>
+    <table class="data-table reveal">
+      <thead><tr><th>ขั้นตอน</th><th>ผลหาร</th><th>เศษ</th></tr></thead>
+      <tbody>
+        <tr><td>25 ÷ 2</td><td>12</td><td><strong>1</strong></td></tr>
+        <tr><td>12 ÷ 2</td><td>6</td><td><strong>0</strong></td></tr>
+        <tr><td>6 ÷ 2</td><td>3</td><td><strong>0</strong></td></tr>
+        <tr><td>3 ÷ 2</td><td>1</td><td><strong>1</strong></td></tr>
+        <tr><td>1 ÷ 2</td><td>0</td><td><strong>1</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="reveal">อ่านจากล่างขึ้นบน: <strong>25₁₀ = 11001₂</strong> ✅</p>
+    <p class="reveal">ตรวจสอบ: 16 + 8 + 0 + 0 + 1 = 25 ✅</p>
 
-    <h2 class="reveal">ภาพดิจิทัลเก็บอย่างไร?</h2>
-    <p class="reveal">ภาพประกอบด้วย <strong>พิกเซล (Pixel)</strong> แต่ละพิกเซลมีค่าสี <strong>RGB</strong> (Red, Green, Blue) ค่า 0–255</p>
+    <h3 class="reveal">วิธีแปลงเลขฐานสอง → ฐานสิบ</h3>
+    <p class="reveal"><strong>ตัวอย่าง: 10110₂ = ?₁₀</strong></p>
+    <p class="reveal">นำแต่ละบิตคูณกับค่าประจำตำแหน่ง แล้วบวกรวม:</p>
+    <p class="reveal"><code>1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 0 + 4 + 2 + 0 = <strong>22</strong></code></p>
+    <p class="reveal">ดังนั้น <strong>10110₂ = 22₁₀</strong> ✅</p>
 
-    <div class="concept-grid reveal">
-      <div class="concept-card"><div class="icon">🔴</div><h4>Red</h4><p>(255, 0, 0) = สีแดงสด</p></div>
-      <div class="concept-card"><div class="icon">🟢</div><h4>Green</h4><p>(0, 255, 0) = เขียวสด</p></div>
-      <div class="concept-card"><div class="icon">🔵</div><h4>Blue</h4><p>(0, 0, 255) = น้ำเงินสด</p></div>
-      <div class="concept-card"><div class="icon">⚫</div><h4>สีดำ/ขาว</h4><p>(0,0,0)=ดำ (255,255,255)=ขาว</p></div>
+
+    <h2 class="reveal">3. หน่วยวัดข้อมูลดิจิทัล</h2>
+    <p class="reveal">
+      หน่วยที่เล็กที่สุดของข้อมูลดิจิทัลคือ <strong>บิต (Bit)</strong> ซึ่งเก็บค่าได้ 0 หรือ 1 หน่วยถัดมาคือ <strong>ไบต์ (Byte)</strong> ซึ่ง 1 ไบต์ = 8 บิต สามารถแทนค่าได้ 256 แบบ (2⁸) พอเก็บตัวอักษร 1 ตัว
+    </p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>หน่วย</th><th>ย่อ</th><th>ขนาด</th><th>ตัวอย่างในชีวิตจริง</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Bit</strong></td><td>b</td><td>0 หรือ 1</td><td>ค่าเปิด/ปิด 1 ค่า สวิตช์ไฟ 1 ดวง</td></tr>
+        <tr><td><strong>Byte</strong></td><td>B</td><td>8 Bits</td><td>ตัวอักษรภาษาอังกฤษ 1 ตัว (เช่น "A")</td></tr>
+        <tr><td><strong>Kilobyte</strong></td><td>KB</td><td>1,024 Bytes</td><td>ข้อความ SMS 1 ข้อความ / อีเมลสั้น ๆ</td></tr>
+        <tr><td><strong>Megabyte</strong></td><td>MB</td><td>1,024 KB</td><td>ภาพถ่ายจากมือถือ 1 รูป (~3–5 MB)</td></tr>
+        <tr><td><strong>Gigabyte</strong></td><td>GB</td><td>1,024 MB</td><td>ภาพยนตร์ HD 1 เรื่อง (~4 GB)</td></tr>
+        <tr><td><strong>Terabyte</strong></td><td>TB</td><td>1,024 GB</td><td>ฮาร์ดดิสก์ทั่วไป 1–4 TB</td></tr>
+        <tr><td><strong>Petabyte</strong></td><td>PB</td><td>1,024 TB</td><td>ข้อมูลทั้งหมดที่ Netflix เก็บ (~60 PB)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="warn-box reveal">
+      <strong>⚠️ ระวังสับสน: Bit (b) vs Byte (B)</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>ความเร็วอินเทอร์เน็ตวัดเป็น <strong>Mbps</strong> (Mega<em>bits</em> per second)</li>
+        <li>ขนาดไฟล์วัดเป็น <strong>MB</strong> (Mega<em>Bytes</em>)</li>
+        <li>ดังนั้น: อินเทอร์เน็ต 100 Mbps ดาวน์โหลดได้ ~12.5 MB/วินาที (หาร 8)</li>
+      </ul>
     </div>
 
-    <h2 class="reveal">การบีบอัดข้อมูล</h2>
+    <h2 class="reveal">4. รหัส ASCII และ Unicode</h2>
+    <p class="reveal">
+      คอมพิวเตอร์เก็บตัวอักษรเป็นตัวเลข จึงต้องมี <strong>"ตารางรหัส"</strong> ที่กำหนดว่าตัวเลขแต่ละค่าแทนตัวอักษรใด
+    </p>
+
+    <h3 class="reveal">ASCII (American Standard Code for Information Interchange)</h3>
+    <p class="reveal">มาตรฐานเก่าแก่ที่สุด ใช้ 7 บิต (128 ตัวอักษร) ครอบคลุมเฉพาะตัวอักษรภาษาอังกฤษ ตัวเลข และสัญลักษณ์พิเศษ</p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>ตัวอักษร</th><th>รหัส ASCII (ฐาน 10)</th><th>ฐานสอง (8 บิต)</th><th>หมายเหตุ</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>65</td><td>01000001</td><td>ตัวพิมพ์ใหญ่ A–Z = 65–90</td></tr>
+        <tr><td>a</td><td>97</td><td>01100001</td><td>ตัวพิมพ์เล็ก a–z = 97–122</td></tr>
+        <tr><td>0</td><td>48</td><td>00110000</td><td>ตัวเลข 0–9 = 48–57</td></tr>
+        <tr><td>(เว้นวรรค)</td><td>32</td><td>00100000</td><td>Space bar</td></tr>
+        <tr><td>@</td><td>64</td><td>01000000</td><td>สัญลักษณ์พิเศษ</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="reveal">Unicode (UTF-8)</h3>
+    <p class="reveal">
+      <strong>Unicode</strong> คือมาตรฐานสากลที่รองรับตัวอักษร <strong>ทุกภาษาในโลก</strong> รวมถึงอักษรไทย ญี่ปุ่น จีน อาหรับ และ Emoji ปัจจุบัน Unicode รองรับกว่า <strong>149,000 ตัวอักษร</strong> ใน 161 ระบบการเขียน
+    </p>
     <ul class="reveal">
-      <li><strong>Lossless</strong> — บีบอัดแล้วคลายได้ข้อมูลเดิม 100% เช่น .zip, .png</li>
-      <li><strong>Lossy</strong> — ตัดรายละเอียดบางส่วนออก เช่น .jpg, .mp3</li>
+      <li>ตัวอักษรไทย "ก" = U+0E01 (รหัส Unicode)</li>
+      <li>Emoji "😀" = U+1F600</li>
+      <li>อักษรจีน "中" = U+4E2D</li>
     </ul>
 
-    <h2 class="reveal">สรุปบทเรียน</h2>
-    <ul class="reveal">
-      <li>💡 คอมพิวเตอร์เก็บข้อมูลเป็น 0 และ 1</li>
-      <li>📏 หน่วย: Bit → Byte → KB → MB → GB → TB</li>
-      <li>🔤 ตัวอักษรถูกเข้ารหัสด้วย ASCII / Unicode</li>
-      <li>🎨 ภาพดิจิทัลใช้ระบบสี RGB</li>
-      <li>📦 การบีบอัด: Lossless vs Lossy</li>
-    </ul>
+    <div class="info-box reveal">
+      <strong>🌍 ทำไม Unicode จึงสำคัญ?</strong>
+      ก่อนมี Unicode แต่ละประเทศใช้ระบบรหัสของตัวเอง เช่น ไทยใช้ TIS-620 ทำให้เปิดไฟล์ข้ามระบบแล้วเห็นเป็น "ภาษาต่างดาว" (ตัวอักษรเพี้ยน) Unicode แก้ปัญหานี้โดยเป็นรหัสกลางใช้ได้ทั่วโลก
+    </div>
+
+
+    <h2 class="reveal">5. ภาพดิจิทัลเก็บอย่างไร?</h2>
+    <p class="reveal">
+      ภาพดิจิทัลประกอบด้วยจุดสีเล็ก ๆ หลายล้านจุดที่เรียกว่า <strong>พิกเซล (Pixel = Picture Element)</strong> ภาพยิ่งมีพิกเซลมาก ยิ่งคมชัด (Resolution สูง) ตัวอย่าง: ภาพ 4K มี 3840×2160 = 8.3 ล้านพิกเซล
+    </p>
+
+    <h3 class="reveal">ระบบสี RGB</h3>
+    <p class="reveal">
+      แต่ละพิกเซลจะมีค่าสีกำหนดด้วยระบบ <strong>RGB (Red, Green, Blue)</strong> แต่ละสีมีค่า 0–255 (ใช้ 8 บิต) ดังนั้น 1 พิกเซลใช้ 3×8 = <strong>24 บิต (True Color)</strong> สามารถแสดงได้ 256³ = <strong>16.7 ล้านสี</strong>
+    </p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🔴</div><h4>Red = 255, G = 0, B = 0</h4><p>สีแดงสด</p></div>
+      <div class="concept-card"><div class="icon">🟢</div><h4>R = 0, Green = 255, B = 0</h4><p>สีเขียวสด</p></div>
+      <div class="concept-card"><div class="icon">🔵</div><h4>R = 0, G = 0, Blue = 255</h4><p>สีน้ำเงินสด</p></div>
+      <div class="concept-card"><div class="icon">⚪</div><h4>R = 255, G = 255, B = 255</h4><p>สีขาว (รวมแสงทุกสี)</p></div>
+      <div class="concept-card"><div class="icon">⚫</div><h4>R = 0, G = 0, B = 0</h4><p>สีดำ (ไม่มีแสง)</p></div>
+      <div class="concept-card"><div class="icon">🟡</div><h4>R = 255, G = 255, B = 0</h4><p>สีเหลือง (แดง + เขียว)</p></div>
+    </div>
+
+    <h3 class="reveal">ความละเอียดภาพ (Resolution)</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ชื่อเรียก</th><th>ขนาด (พิกเซล)</th><th>จำนวนพิกเซล</th><th>ใช้กับ</th></tr></thead>
+      <tbody>
+        <tr><td>HD (720p)</td><td>1280 × 720</td><td>~0.9 ล้าน</td><td>YouTube คุณภาพปกติ</td></tr>
+        <tr><td>Full HD (1080p)</td><td>1920 × 1080</td><td>~2.1 ล้าน</td><td>จอมอนิเตอร์ทั่วไป</td></tr>
+        <tr><td>2K (QHD)</td><td>2560 × 1440</td><td>~3.7 ล้าน</td><td>จอเกม ถ่ายภาพ</td></tr>
+        <tr><td>4K (UHD)</td><td>3840 × 2160</td><td>~8.3 ล้าน</td><td>TV คุณภาพสูง Netflix</td></tr>
+        <tr><td>8K</td><td>7680 × 4320</td><td>~33 ล้าน</td><td>TV ระดับเรือธง</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">6. เสียงดิจิทัลเก็บอย่างไร?</h2>
+    <p class="reveal">
+      เสียงในธรรมชาติเป็นคลื่นต่อเนื่อง (Analog) คอมพิวเตอร์จะ <strong>"สุ่มตัวอย่าง" (Sampling)</strong> คลื่นเสียงหลายพันครั้งต่อวินาที แล้วแปลงความดังแต่ละจุดเป็นตัวเลข
+    </p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🎵</div><h4>Sample Rate (อัตราสุ่มตัวอย่าง)</h4><p>จำนวนครั้งที่วัดเสียงต่อวินาที เช่น 44,100 Hz (CD) หมายถึงวัด 44,100 ครั้ง/วินาที ยิ่งสูงยิ่งเสียงคมชัด</p></div>
+      <div class="concept-card"><div class="icon">📊</div><h4>Bit Depth (ความละเอียดบิต)</h4><p>จำนวนบิตที่ใช้บันทึกความดังในแต่ละตัวอย่าง เช่น 16 bit = 65,536 ระดับความดัง (คุณภาพ CD)</p></div>
+    </div>
+
+    <table class="data-table reveal">
+      <thead><tr><th>คุณภาพเสียง</th><th>Sample Rate</th><th>Bit Depth</th><th>ตัวอย่าง</th></tr></thead>
+      <tbody>
+        <tr><td>โทรศัพท์</td><td>8,000 Hz</td><td>8 bit</td><td>การโทรด้วย 3G</td></tr>
+        <tr><td>CD (มาตรฐาน)</td><td>44,100 Hz</td><td>16 bit</td><td>เพลงที่ซื้อจาก iTunes</td></tr>
+        <tr><td>Hi-Res Audio</td><td>96,000 Hz</td><td>24 bit</td><td>เพลงคุณภาพสตูดิโอ</td></tr>
+      </tbody>
+    </table>
+
+
+    <h2 class="reveal">7. การบีบอัดข้อมูล (Data Compression)</h2>
+    <p class="reveal">
+      การบีบอัดข้อมูลทำให้ไฟล์มีขนาดเล็กลง เพื่อประหยัดพื้นที่จัดเก็บและส่งผ่านอินเทอร์เน็ตได้เร็วขึ้น มี 2 ประเภทหลัก:
+    </p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>คุณสมบัติ</th><th>Lossless (ไม่เสียข้อมูล)</th><th>Lossy (เสียข้อมูลบางส่วน)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>หลักการ</strong></td><td>หาและลดความซ้ำซ้อน คลายออกได้ข้อมูลเดิม 100%</td><td>ตัดรายละเอียดที่คนไม่ค่อยสังเกตออก กู้คืนไม่ได้</td></tr>
+        <tr><td><strong>อัตราบีบอัด</strong></td><td>เล็กลง 20–60%</td><td>เล็กลง 70–95%</td></tr>
+        <tr><td><strong>คุณภาพ</strong></td><td>เหมือนเดิม 100%</td><td>ลดลงเล็กน้อย (คนไม่ค่อยสังเกต)</td></tr>
+        <tr><td><strong>ไฟล์ภาพ</strong></td><td>.png, .gif, .bmp, .tiff</td><td>.jpg, .webp, .heic</td></tr>
+        <tr><td><strong>ไฟล์เสียง</strong></td><td>.flac, .wav, .alac</td><td>.mp3, .aac, .ogg</td></tr>
+        <tr><td><strong>ไฟล์วิดีโอ</strong></td><td>(ไม่นิยม เพราะไฟล์ใหญ่มาก)</td><td>.mp4, .mkv, .webm</td></tr>
+        <tr><td><strong>ไฟล์ทั่วไป</strong></td><td>.zip, .rar, .7z, .gz</td><td>—</td></tr>
+        <tr><td><strong>เหมาะกับ</strong></td><td>โค้ด เอกสาร ภาพต้นฉบับ</td><td>แชร์บนเว็บ ส่งผ่านแชท Streaming</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip-box reveal">
+      <strong>💡 เปรียบเทียบในชีวิตจริง</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li><strong>Lossless</strong> เหมือนพับเสื้อใส่กระเป๋า — คลี่ออกมาเสื้อยังเหมือนเดิมทุกประการ</li>
+        <li><strong>Lossy</strong> เหมือนย่อสรุปหนังสือ 300 หน้าเหลือ 10 หน้า — เนื้อหาหลักยังอยู่ แต่รายละเอียดบางส่วนหายไป</li>
+      </ul>
+    </div>
+
+    <h2 class="reveal">8. ระบบเลขฐานอื่น ๆ ที่ใช้ในคอมพิวเตอร์</h2>
+    <p class="reveal">นอกจากฐาน 2 (Binary) ยังมีฐานอื่นที่ใช้กันบ่อย:</p>
+    <table class="data-table reveal">
+      <thead><tr><th>ระบบเลข</th><th>ฐาน</th><th>สัญลักษณ์</th><th>ใช้ทำอะไร</th><th>ตัวอย่าง</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Binary (ฐาน 2)</strong></td><td>2</td><td>0, 1</td><td>ข้อมูลภายใน CPU</td><td>11001 = 25</td></tr>
+        <tr><td><strong>Octal (ฐาน 8)</strong></td><td>8</td><td>0–7</td><td>สิทธิ์ไฟล์ใน Linux</td><td>755 = rwxr-xr-x</td></tr>
+        <tr><td><strong>Decimal (ฐาน 10)</strong></td><td>10</td><td>0–9</td><td>ชีวิตประจำวันของมนุษย์</td><td>255</td></tr>
+        <tr><td><strong>Hexadecimal (ฐาน 16)</strong></td><td>16</td><td>0–9, A–F</td><td>รหัสสี ที่อยู่หน่วยความจำ</td><td>FF = 255, #FF5733</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box reveal">
+      <strong>🎨 Hex Color Code ที่เห็นในเว็บ</strong>
+      <p style="margin-top:8px;">รหัสสี <code>#FF5733</code> แปลว่า: Red=FF(255), Green=57(87), Blue=33(51) → สีส้มแดง</p>
+    </div>
+
+    <h2 class="reveal">9. สรุปบทเรียน</h2>
+    <div class="info-box reveal">
+      <strong>📝 สรุปสาระสำคัญ</strong>
+      <ul style="margin-top:8px; padding-left:20px;">
+        <li>💡 คอมพิวเตอร์ใช้เลขฐานสอง (0 กับ 1) เพราะวงจรมี 2 สถานะ</li>
+        <li>📏 หน่วยวัด: 1 Byte = 8 Bits → KB → MB → GB → TB</li>
+        <li>🔤 ASCII รองรับ 128 ตัวอักษร (อังกฤษ) / Unicode รองรับทุกภาษา</li>
+        <li>🎨 ภาพดิจิทัล = พิกเซล + ค่าสี RGB (0–255 ต่อสี)</li>
+        <li>🎵 เสียงดิจิทัล = Sample Rate × Bit Depth</li>
+        <li>📦 Lossless = ไม่เสียข้อมูล (.png, .zip) / Lossy = เสียบางส่วน (.jpg, .mp3)</li>
+        <li>🔢 Hex (ฐาน 16) ใช้กำหนดสีและที่อยู่หน่วยความจำ</li>
+      </ul>
+    </div>
+
+    <!-- กิจกรรมท้ายบท -->
+    <h2 class="reveal">📝 กิจกรรมท้ายบท</h2>
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 1: แปลงเลขฐาน</strong>
+      <p style="margin-top:8px;">จงแปลงเลขต่อไปนี้:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>42₁₀ = ?₂ (ฐานสิบ → ฐานสอง)</li>
+        <li>100₁₀ = ?₂</li>
+        <li>1010101₂ = ?₁₀ (ฐานสอง → ฐานสิบ)</li>
+        <li>11111111₂ = ?₁₀</li>
+        <li>FF₁₆ = ?₁₀ (ฐาน 16 → ฐานสิบ)</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 2: คำนวณขนาดไฟล์</strong>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>ภาพ Full HD (1920×1080) แบบ True Color (24 bit/พิกเซล) ที่ไม่บีบอัด มีขนาดกี่ MB?</li>
+        <li>เพลงคุณภาพ CD (44,100 Hz, 16 bit, 2 ช่องเสียง) ยาว 3 นาที มีขนาดกี่ MB?</li>
+        <li>อินเทอร์เน็ต 100 Mbps ดาวน์โหลดไฟล์ 500 MB ใช้เวลากี่วินาที?</li>
+      </ol>
+    </div>
+
+    <div class="warn-box reveal">
+      <strong>กิจกรรมที่ 3: เปรียบเทียบ Lossy vs Lossless</strong>
+      <p style="margin-top:8px;">ในสถานการณ์ต่อไปนี้ ควรใช้การบีบอัดแบบใด? อธิบายเหตุผล:</p>
+      <ol style="margin-top:8px; padding-left:20px;">
+        <li>ส่งภาพถ่ายให้เพื่อนผ่าน LINE</li>
+        <li>เก็บไฟล์ภาพต้นฉบับจากกล้อง DSLR สำหรับแต่งภายหลัง</li>
+        <li>อัปโหลดเพลงขึ้น Spotify</li>
+        <li>ส่งไฟล์ Excel ข้อมูลการเงินให้หัวหน้า</li>
+      </ol>
+    </div>
 
     <div class="lesson-nav">
       <a href="lesson3.html">← บทที่ 3: อินเทอร์เน็ต</a>

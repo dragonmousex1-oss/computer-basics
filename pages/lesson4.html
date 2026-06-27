@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 4 — ข้อมูลและการประมวลผล | CompLearn</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fff; }
+    .progress-bar-wrap { position: fixed; top: 56px; left: 0; right: 0; height: 3px; background: rgba(0,0,0,0.06); z-index: 999; }
+    #readProgress { height: 100%; width: 0; background: linear-gradient(90deg,#ff9500,#ffcc00); transition: width 0.1s; }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <div class="progress-bar-wrap"><div id="readProgress"></div></div>
+
+  <div class="lesson-hero">
+    <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
+    <div class="lesson-badge badge-orange">📊 บทที่ 4 · ข้อมูลดิจิทัล</div>
+    <h1>ข้อมูลและ<br>การประมวลผล</h1>
+    <p class="lead">ทำความเข้าใจว่าคอมพิวเตอร์เก็บและประมวลผลข้อมูลอย่างไร ตั้งแต่เลข 0 กับ 1 ไปจนถึงรูปภาพและวิดีโอ</p>
+  </div>
+
+  <div class="lesson-body">
+    <h2 class="reveal">คอมพิวเตอร์เข้าใจแค่ 0 กับ 1</h2>
+    <p class="reveal">คอมพิวเตอร์ทำงานด้วยกระแสไฟฟ้าที่มีเพียง 2 สถานะ: <strong>มีไฟ (1)</strong> กับ <strong>ไม่มีไฟ (0)</strong> ข้อมูลทุกอย่างถูกแปลงเป็น 0 และ 1</p>
+
+    <div class="info-box reveal"><strong>🔢 เลขฐานสอง (Binary)</strong> ใช้เพียง 2 ตัวเลข 0 กับ 1 · เลข 5 ในฐานสิบ = 101 ในฐานสอง</div>
+
+    <h2 class="reveal">หน่วยวัดข้อมูล</h2>
+    <table class="data-table reveal">
+      <thead><tr><th>หน่วย</th><th>ขนาด</th><th>ตัวอย่าง</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 Bit</strong></td><td>0 หรือ 1</td><td>ค่าจริง/เท็จ 1 ค่า</td></tr>
+        <tr><td><strong>1 Byte</strong></td><td>8 Bits</td><td>ตัวอักษร 1 ตัว</td></tr>
+        <tr><td><strong>1 KB</strong></td><td>1,024 Bytes</td><td>ข้อความ 1 ย่อหน้า</td></tr>
+        <tr><td><strong>1 MB</strong></td><td>1,024 KB</td><td>รูปถ่าย 1 รูป</td></tr>
+        <tr><td><strong>1 GB</strong></td><td>1,024 MB</td><td>ภาพยนตร์ 1 เรื่อง</td></tr>
+        <tr><td><strong>1 TB</strong></td><td>1,024 GB</td><td>ภาพยนตร์ ~500 เรื่อง</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">การแปลงเลขฐานสิบเป็นฐานสอง</h2>
+    <p class="reveal"><strong>ตัวอย่าง: แปลงเลข 13</strong> → หารด้วย 2 ซ้ำ ๆ อ่านเศษจากล่างขึ้นบน</p>
+    <ul class="reveal">
+      <li>13 ÷ 2 = 6 เศษ <strong>1</strong></li>
+      <li>6 ÷ 2 = 3 เศษ <strong>0</strong></li>
+      <li>3 ÷ 2 = 1 เศษ <strong>1</strong></li>
+      <li>1 ÷ 2 = 0 เศษ <strong>1</strong></li>
+    </ul>
+    <p class="reveal">ผลลัพธ์: <strong>13₁₀ = 1101₂</strong></p>
+
+    <h2 class="reveal">ภาพดิจิทัลเก็บอย่างไร?</h2>
+    <p class="reveal">ภาพประกอบด้วย <strong>พิกเซล (Pixel)</strong> แต่ละพิกเซลมีค่าสี <strong>RGB</strong> (Red, Green, Blue) ค่า 0–255</p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🔴</div><h4>Red</h4><p>(255, 0, 0) = สีแดงสด</p></div>
+      <div class="concept-card"><div class="icon">🟢</div><h4>Green</h4><p>(0, 255, 0) = เขียวสด</p></div>
+      <div class="concept-card"><div class="icon">🔵</div><h4>Blue</h4><p>(0, 0, 255) = น้ำเงินสด</p></div>
+      <div class="concept-card"><div class="icon">⚫</div><h4>สีดำ/ขาว</h4><p>(0,0,0)=ดำ (255,255,255)=ขาว</p></div>
+    </div>
+
+    <h2 class="reveal">การบีบอัดข้อมูล</h2>
+    <ul class="reveal">
+      <li><strong>Lossless</strong> — บีบอัดแล้วคลายได้ข้อมูลเดิม 100% เช่น .zip, .png</li>
+      <li><strong>Lossy</strong> — ตัดรายละเอียดบางส่วนออก เช่น .jpg, .mp3</li>
+    </ul>
+
+    <h2 class="reveal">สรุปบทเรียน</h2>
+    <ul class="reveal">
+      <li>💡 คอมพิวเตอร์เก็บข้อมูลเป็น 0 และ 1</li>
+      <li>📏 หน่วย: Bit → Byte → KB → MB → GB → TB</li>
+      <li>🔤 ตัวอักษรถูกเข้ารหัสด้วย ASCII / Unicode</li>
+      <li>🎨 ภาพดิจิทัลใช้ระบบสี RGB</li>
+      <li>📦 การบีบอัด: Lossless vs Lossy</li>
+    </ul>
+
+    <div class="lesson-nav">
+      <a href="lesson3.html">← บทที่ 3: อินเทอร์เน็ต</a>
+      <a href="lesson5.html">บทที่ 5: ความปลอดภัย →</a>
+    </div>
+  </div>
+  <script src="../script.js"></script>
+</body>
+</html>

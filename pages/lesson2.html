@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 2 — ซอฟต์แวร์และระบบปฏิบัติการ | CompLearn</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fff; }
+    .progress-bar-wrap { position: fixed; top: 56px; left: 0; right: 0; height: 3px; background: rgba(0,0,0,0.06); z-index: 999; }
+    #readProgress { height: 100%; width: 0; background: linear-gradient(90deg,#8b5cf6,#a78bfa); transition: width 0.1s; }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <div class="progress-bar-wrap"><div id="readProgress"></div></div>
+
+  <div class="lesson-hero">
+    <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
+    <div class="lesson-badge badge-purple">🧠 บทที่ 2 · ซอฟต์แวร์</div>
+    <h1>ซอฟต์แวร์และ<br>ระบบปฏิบัติการ</h1>
+    <p class="lead">ทำความเข้าใจโปรแกรมที่ทำให้คอมพิวเตอร์มีชีวิต ตั้งแต่ระบบปฏิบัติการไปจนถึงแอปในชีวิตประจำวัน</p>
+  </div>
+
+  <div class="lesson-body">
+    <h2 class="reveal">ซอฟต์แวร์คืออะไร?</h2>
+    <p class="reveal"><strong>ซอฟต์แวร์ (Software)</strong> คือชุดคำสั่งที่บอกให้ฮาร์ดแวร์ทำงานตามที่ต้องการ</p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🖥️</div><h4>ซอฟต์แวร์ระบบ</h4><p>ควบคุมการทำงานพื้นฐาน เช่น ระบบปฏิบัติการ ไดรเวอร์</p></div>
+      <div class="concept-card"><div class="icon">📱</div><h4>ซอฟต์แวร์ประยุกต์</h4><p>โปรแกรมที่ใช้งานทั่วไป เช่น Word, Chrome, LINE, เกม</p></div>
+    </div>
+
+    <h2 class="reveal">ระบบปฏิบัติการ (Operating System)</h2>
+    <p class="reveal"><strong>OS</strong> คือซอฟต์แวร์หลักที่เป็นตัวกลางระหว่างฮาร์ดแวร์กับผู้ใช้ จัดการทรัพยากรทั้งหมดของเครื่อง</p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>ระบบปฏิบัติการ</th><th>ผู้พัฒนา</th><th>ใช้กับ</th><th>จุดเด่น</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Windows 11</strong></td><td>Microsoft</td><td>PC, แล็บท็อป</td><td>รองรับซอฟต์แวร์หลากหลาย</td></tr>
+        <tr><td><strong>macOS</strong></td><td>Apple</td><td>Mac, MacBook</td><td>ดีไซน์สวย เสถียรภาพสูง</td></tr>
+        <tr><td><strong>Linux</strong></td><td>Open Source</td><td>PC, เซิร์ฟเวอร์</td><td>ฟรี ปลอดภัย ยืดหยุ่น</td></tr>
+        <tr><td><strong>Android</strong></td><td>Google</td><td>มือถือ, แท็บเล็ต</td><td>แอปมาก ปรับแต่งได้</td></tr>
+        <tr><td><strong>iOS</strong></td><td>Apple</td><td>iPhone, iPad</td><td>ปลอดภัย อัปเดตนาน</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">ไฟล์และโฟลเดอร์</h2>
+    <p class="reveal">ชื่อไฟล์มีนามสกุล (Extension) บอกประเภท เช่น <code>.jpg</code> (รูป), <code>.mp4</code> (วิดีโอ), <code>.pdf</code> (เอกสาร)</p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">📄</div><h4>ไฟล์เอกสาร</h4><p>.doc, .pdf, .txt, .pptx, .xlsx</p></div>
+      <div class="concept-card"><div class="icon">🖼️</div><h4>ไฟล์รูปภาพ</h4><p>.jpg, .png, .gif, .webp, .svg</p></div>
+      <div class="concept-card"><div class="icon">🎵</div><h4>ไฟล์เสียง/วิดีโอ</h4><p>.mp3, .wav, .mp4, .mov</p></div>
+      <div class="concept-card"><div class="icon">⚙️</div><h4>ไฟล์โปรแกรม</h4><p>.exe (Win), .app (Mac), .apk (Android)</p></div>
+    </div>
+
+    <h2 class="reveal">ซอฟต์แวร์โอเพนซอร์ส</h2>
+    <p class="reveal"><strong>Open Source</strong> คือซอฟต์แวร์ที่เปิดโค้ดให้ใช้ฟรี เช่น Linux, Firefox, LibreOffice</p>
+
+    <div class="tip-box reveal"><strong>✅ ซอฟต์แวร์ฟรีแนะนำ</strong> Google Docs · Canva · GIMP · Audacity · VS Code</div>
+
+    <h2 class="reveal">สรุปบทเรียน</h2>
+    <ul class="reveal">
+      <li>🧠 ซอฟต์แวร์ = ชุดคำสั่งที่บอกให้ฮาร์ดแวร์ทำงาน</li>
+      <li>🖥️ ระบบปฏิบัติการเป็นตัวกลางระหว่างผู้ใช้กับฮาร์ดแวร์</li>
+      <li>📁 ไฟล์มีนามสกุลบอกประเภท</li>
+      <li>🆓 Open Source คือซอฟต์แวร์ที่ใช้ฟรีและเปิดโค้ด</li>
+    </ul>
+
+    <div class="lesson-nav">
+      <a href="lesson1.html">← บทที่ 1: ฮาร์ดแวร์</a>
+      <a href="lesson3.html">บทที่ 3: อินเทอร์เน็ต →</a>
+    </div>
+  </div>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คอมพิวเตอร์เบื้องต้น — เรียนรู้ได้ทุกที่</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+        </svg>
+        <span>CompLearn</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#lessons">บทเรียน</a></li>
+        <li><a href="#topics">หัวข้อ</a></li>
+        <li><a href="#about">เกี่ยวกับ</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('lessons').scrollIntoView({behavior:'smooth'})">เริ่มเรียน</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="เมนู">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">สำหรับนักเรียนมัธยม</p>
+      <h1 class="hero-title">คอมพิวเตอร์<br><span class="gradient-text">เบื้องต้น</span></h1>
+      <p class="hero-subtitle">เรียนรู้พื้นฐานคอมพิวเตอร์อย่างเข้าใจง่าย<br>จากศูนย์สู่ความเชี่ยวชาญในไม่กี่ชั่วโมง</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('lessons').scrollIntoView({behavior:'smooth'})">เริ่มเรียนฟรี</button>
+        <a href="#topics" class="btn-ghost">ดูหัวข้อทั้งหมด ↓</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card card-1">
+        <span class="card-icon">💻</span>
+        <span>Hardware</span>
+      </div>
+      <div class="floating-card card-2">
+        <span class="card-icon">🧠</span>
+        <span>Software</span>
+      </div>
+      <div class="floating-card card-3">
+        <span class="card-icon">🌐</span>
+        <span>Internet</span>
+      </div>
+      <div class="floating-card card-4">
+        <span class="card-icon">🔐</span>
+        <span>Security</span>
+      </div>
+      <div class="hero-circle"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number">5</span>
+        <span class="stat-label">บทเรียนหลัก</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">30+</span>
+        <span class="stat-label">หัวข้อย่อย</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">ฟรี</span>
+        <span class="stat-label">100% ไม่มีค่าใช้จ่าย</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">ม.1–6</span>
+        <span class="stat-label">ระดับชั้นที่เหมาะสม</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LESSONS GRID ===== -->
+  <section class="lessons-section" id="lessons">
+    <div class="section-header">
+      <p class="section-eyebrow">บทเรียนทั้งหมด</p>
+      <h2 class="section-title">เลือกหัวข้อที่ต้องการเรียน</h2>
+      <p class="section-subtitle">เนื้อหาครอบคลุมตั้งแต่พื้นฐานจนถึงการประยุกต์ใช้งานจริง</p>
+    </div>
+    <div class="lessons-grid">
+
+      <a href="pages/lesson1.html" class="lesson-card lesson-card--blue">
+        <div class="lesson-num">01</div>
+        <div class="lesson-icon">💻</div>
+        <h3>ฮาร์ดแวร์คอมพิวเตอร์</h3>
+        <p>เรียนรู้ส่วนประกอบต่าง ๆ ของคอมพิวเตอร์ ทั้ง CPU, RAM, จอภาพ และอุปกรณ์รอบข้าง</p>
+        <div class="lesson-meta">
+          <span class="tag">พื้นฐาน</span>
+          <span class="lesson-time">⏱ 20 นาที</span>
+        </div>
+        <div class="lesson-arrow">→</div>
+      </a>
+
+      <a href="pages/lesson2.html" class="lesson-card lesson-card--purple">
+        <div class="lesson-num">02</div>
+        <div class="lesson-icon">🧠</div>
+        <h3>ซอฟต์แวร์และระบบปฏิบัติการ</h3>
+        <p>ทำความรู้จักกับโปรแกรม แอปพลิเคชัน และระบบปฏิบัติการที่ทำให้คอมพิวเตอร์ทำงานได้</p>
+        <div class="lesson-meta">
+          <span class="tag">พื้นฐาน</span>
+          <span class="lesson-time">⏱ 25 นาที</span>
+        </div>
+        <div class="lesson-arrow">→</div>
+      </a>
+
+      <a href="pages/lesson3.html" class="lesson-card lesson-card--green">
+        <div class="lesson-num">03</div>
+        <div class="lesson-icon">🌐</div>
+        <h3>อินเทอร์เน็ตและเครือข่าย</h3>
+        <p>อินเทอร์เน็ตทำงานอย่างไร? ทำความเข้าใจเครือข่าย IP Address และการสื่อสารข้อมูล</p>
+        <div class="lesson-meta">
+          <span class="tag">กลาง</span>
+          <span class="lesson-time">⏱ 30 นาที</span>
+        </div>
+        <div class="lesson-arrow">→</div>
+      </a>
+
+      <a href="pages/lesson4.html" class="lesson-card lesson-card--orange">
+        <div class="lesson-num">04</div>
+        <div class="lesson-icon">📊</div>
+        <h3>ข้อมูลและการประมวลผล</h3>
+        <p>ข้อมูลดิจิทัลคืออะไร? เลขฐานสอง บิต ไบต์ และวิธีที่คอมพิวเตอร์เก็บและประมวลผลข้อมูล</p>
+        <div class="lesson-meta">
+          <span class="tag">กลาง</span>
+          <span class="lesson-time">⏱ 35 นาที</span>
+        </div>
+        <div class="lesson-arrow">→</div>
+      </a>
+
+      <a href="pages/lesson5.html" class="lesson-card lesson-card--red">
+        <div class="lesson-num">05</div>
+        <div class="lesson-icon">🔐</div>
+        <h3>ความปลอดภัยทางไซเบอร์</h3>
+        <p>รู้จักภัยคุกคามออนไลน์ วิธีป้องกันตัว รหัสผ่านที่ดี และการใช้อินเทอร์เน็ตอย่างปลอดภัย</p>
+        <div class="lesson-meta">
+          <span class="tag">สำคัญ</span>
+          <span class="lesson-time">⏱ 25 นาที</span>
+        </div>
+        <div class="lesson-arrow">→</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== TOPICS HIGHLIGHT ===== -->
+  <section class="topics-section" id="topics">
+    <div class="section-header">
+      <p class="section-eyebrow">สิ่งที่จะได้เรียนรู้</p>
+      <h2 class="section-title">ความรู้ครบถ้วนทุกด้าน</h2>
+    </div>
+    <div class="topics-grid">
+      <div class="topic-item"><span>🔲</span> ส่วนประกอบ CPU</div>
+      <div class="topic-item"><span>💾</span> หน่วยความจำ RAM & ROM</div>
+      <div class="topic-item"><span>🖥️</span> อุปกรณ์ Input/Output</div>
+      <div class="topic-item"><span>📱</span> ระบบปฏิบัติการ Windows / macOS / Linux</div>
+      <div class="topic-item"><span>🌍</span> วิธีการทำงานของ Internet</div>
+      <div class="topic-item"><span>📡</span> Wi-Fi และการเชื่อมต่อไร้สาย</div>
+      <div class="topic-item"><span>🔢</span> เลขฐานสอง (Binary)</div>
+      <div class="topic-item"><span>📁</span> ไฟล์และโฟลเดอร์</div>
+      <div class="topic-item"><span>🛡️</span> ไวรัสและมัลแวร์</div>
+      <div class="topic-item"><span>🔑</span> รหัสผ่านที่ปลอดภัย</div>
+      <div class="topic-item"><span>☁️</span> Cloud Computing</div>
+      <div class="topic-item"><span>🤖</span> AI เบื้องต้น</div>
+    </div>
+  </section>
+
+  <!-- ===== CALLOUT BANNER ===== -->
+  <section class="callout-section">
+    <div class="callout-inner">
+      <p class="callout-eyebrow">พร้อมแล้วหรือยัง?</p>
+      <h2 class="callout-title">เริ่มต้นการเรียนรู้<br>ได้เลยวันนี้</h2>
+      <p class="callout-sub">ไม่ต้องสมัครสมาชิก ไม่มีค่าใช้จ่าย เข้าถึงได้ทุกที่ทุกเวลา</p>
+      <button class="btn-primary btn-large" onclick="document.getElementById('lessons').scrollIntoView({behavior:'smooth'})">ไปที่บทเรียน →</button>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <p class="section-eyebrow">เกี่ยวกับเรา</p>
+        <h2>ออกแบบมาเพื่อ<br>นักเรียนไทย</h2>
+        <p>เนื้อหาทุกบทเรียนถูกออกแบบให้เหมาะกับนักเรียนระดับมัธยมศึกษา อธิบายด้วยภาษาไทยที่เข้าใจง่าย มีตัวอย่างที่ใกล้ชิดกับชีวิตประจำวัน และสอดคล้องกับหลักสูตรวิชาเทคโนโลยีสารสนเทศ</p>
+        <ul class="about-list">
+          <li>✅ ภาษาไทยชัดเจน เข้าใจง่าย</li>
+          <li>✅ มีรูปภาพประกอบทุกหัวข้อ</li>
+          <li>✅ สอดคล้องกับหลักสูตรแกนกลาง</li>
+          <li>✅ เหมาะสำหรับอ่านบนมือถือ</li>
+        </ul>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="about-card-icon">📚</div>
+          <h4>เนื้อหาครบถ้วน</h4>
+          <p>ครอบคลุมทุกหัวข้อสำคัญในวิชาคอมพิวเตอร์ระดับมัธยม</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🎯</div>
+          <h4>เข้าใจง่าย</h4>
+          <p>อธิบายด้วยภาษาธรรมดา มีตัวอย่างจากชีวิตจริง</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">📱</div>
+          <h4>ใช้งานทุกอุปกรณ์</h4>
+          <p>รองรับมือถือ แท็บเล็ต และคอมพิวเตอร์</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+          </svg>
+          <span>CompLearn</span>
+        </a>
+        <p>แหล่งเรียนรู้คอมพิวเตอร์เบื้องต้นสำหรับนักเรียนไทย</p>
+      </div>
+      <div class="footer-links">
+        <h5>บทเรียน</h5>
+        <a href="pages/lesson1.html">ฮาร์ดแวร์</a>
+        <a href="pages/lesson2.html">ซอฟต์แวร์</a>
+        <a href="pages/lesson3.html">อินเทอร์เน็ต</a>
+        <a href="pages/lesson4.html">ข้อมูลดิจิทัล</a>
+        <a href="pages/lesson5.html">ความปลอดภัย</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 CompLearn · สร้างเพื่อนักเรียนไทยทุกคน</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 3 — อินเทอร์เน็ตและเครือข่าย | CompLearn</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fff; }
+    .progress-bar-wrap { position: fixed; top: 56px; left: 0; right: 0; height: 3px; background: rgba(0,0,0,0.06); z-index: 999; }
+    #readProgress { height: 100%; width: 0; background: linear-gradient(90deg,#34c759,#30d158); transition: width 0.1s; }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <div class="progress-bar-wrap"><div id="readProgress"></div></div>
+
+  <div class="lesson-hero">
+    <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
+    <div class="lesson-badge badge-green">🌐 บทที่ 3 · เครือข่าย</div>
+    <h1>อินเทอร์เน็ต<br>และเครือข่าย</h1>
+    <p class="lead">ค้นพบว่าอินเทอร์เน็ตทำงานอย่างไร ตั้งแต่สายเคเบิลใต้ทะเลไปจนถึงหน้าเว็บที่แสดงบนจอของคุณ</p>
+  </div>
+
+  <div class="lesson-body">
+    <h2 class="reveal">เครือข่ายคอมพิวเตอร์คืออะไร?</h2>
+    <p class="reveal"><strong>เครือข่ายคอมพิวเตอร์</strong> คือการเชื่อมต่ออุปกรณ์ตั้งแต่ 2 เครื่องขึ้นไปเพื่อแบ่งปันข้อมูล</p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🏠</div><h4>LAN</h4><p>เครือข่ายพื้นที่เล็ก เช่น บ้าน โรงเรียน</p></div>
+      <div class="concept-card"><div class="icon">🌍</div><h4>WAN</h4><p>เครือข่ายระยะไกล ครอบคลุมทั่วโลก</p></div>
+      <div class="concept-card"><div class="icon">📶</div><h4>Wi-Fi</h4><p>เครือข่ายไร้สาย ใช้คลื่นวิทยุ</p></div>
+      <div class="concept-card"><div class="icon">🏙️</div><h4>MAN</h4><p>เครือข่ายระดับเมือง</p></div>
+    </div>
+
+    <h2 class="reveal">IP Address คืออะไร?</h2>
+    <p class="reveal"><strong>IP Address</strong> คือหมายเลขประจำตัวของอุปกรณ์ในเครือข่าย เหมือน "ที่อยู่บ้าน"</p>
+
+    <table class="data-table reveal">
+      <thead><tr><th>ประเภท</th><th>ตัวอย่าง</th><th>จำนวนที่รองรับ</th></tr></thead>
+      <tbody>
+        <tr><td><strong>IPv4</strong></td><td>192.168.1.1</td><td>~4.3 พันล้าน</td></tr>
+        <tr><td><strong>IPv6</strong></td><td>2001:0db8::1</td><td>340 ล้านล้านล้านล้าน</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="reveal">อินเทอร์เน็ตทำงานอย่างไร?</h2>
+    <ol class="reveal">
+      <li><strong>DNS Lookup</strong> — ถามว่า google.com มี IP อะไร</li>
+      <li><strong>TCP Connection</strong> — สร้างการเชื่อมต่อ</li>
+      <li><strong>HTTP Request</strong> — ส่งคำขอ</li>
+      <li><strong>Server Response</strong> — ส่งไฟล์กลับมา</li>
+      <li><strong>Render</strong> — แสดงเป็นหน้าเว็บ</li>
+    </ol>
+
+    <h2 class="reveal">โปรโตคอลสำคัญ</h2>
+    <table class="data-table reveal">
+      <thead><tr><th>โปรโตคอล</th><th>ใช้สำหรับ</th></tr></thead>
+      <tbody>
+        <tr><td><strong>HTTP/HTTPS</strong></td><td>รับส่งข้อมูลเว็บไซต์</td></tr>
+        <tr><td><strong>DNS</strong></td><td>แปลงชื่อโดเมนเป็น IP</td></tr>
+        <tr><td><strong>FTP</strong></td><td>โอนไฟล์ระหว่างเครื่อง</td></tr>
+        <tr><td><strong>SMTP/POP3</strong></td><td>ส่งและรับอีเมล</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip-box reveal"><strong>🔐 ควรตั้งรหัส Wi-Fi อย่างไร?</strong> ใช้ WPA3/WPA2 · ตั้งรหัสยาวและซับซ้อน · เปลี่ยนรหัสทุก 6 เดือน</div>
+
+    <h2 class="reveal">สรุปบทเรียน</h2>
+    <ul class="reveal">
+      <li>🌐 เครือข่ายคือการเชื่อมต่ออุปกรณ์เพื่อแบ่งปันข้อมูล</li>
+      <li>🏷️ IP Address คือที่อยู่ของอุปกรณ์ในเครือข่าย</li>
+      <li>🔗 DNS แปลงชื่อโดเมนเป็น IP Address</li>
+      <li>📡 Wi-Fi ใช้คลื่นวิทยุในการเชื่อมต่อไร้สาย</li>
+      <li>☁️ Cloud คือบริการคอมพิวเตอร์ผ่านอินเทอร์เน็ต</li>
+    </ul>
+
+    <div class="lesson-nav">
+      <a href="lesson2.html">← บทที่ 2: ซอฟต์แวร์</a>
+      <a href="lesson4.html">บทที่ 4: ข้อมูลดิจิทัล →</a>
+    </div>
+  </div>
+  <script src="../script.js"></script>
+</body>
+</html>

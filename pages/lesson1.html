@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 1 — ฮาร์ดแวร์คอมพิวเตอร์ | CompLearn</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fff; }
+    .progress-bar-wrap { position: fixed; top: 56px; left: 0; right: 0; height: 3px; background: rgba(0,0,0,0.06); z-index: 999; }
+    #readProgress { height: 100%; width: 0; background: linear-gradient(90deg,#0071e3,#34aadc); transition: width 0.1s; }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <div class="progress-bar-wrap"><div id="readProgress"></div></div>
+
+  <div class="lesson-hero">
+    <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
+    <div class="lesson-badge badge-blue">💻 บทที่ 1 · ฮาร์ดแวร์</div>
+    <h1>ฮาร์ดแวร์<br>คอมพิวเตอร์</h1>
+    <p class="lead">เรียนรู้ส่วนประกอบทางกายภาพทั้งหมดของคอมพิวเตอร์ ตั้งแต่ชิ้นส่วนภายในไปจนถึงอุปกรณ์ต่อพ่วงภายนอก</p>
+  </div>
+
+  <div class="lesson-body">
+    <h2 class="reveal">ฮาร์ดแวร์คืออะไร?</h2>
+    <p class="reveal"><strong>ฮาร์ดแวร์ (Hardware)</strong> หมายถึง ส่วนประกอบทางกายภาพของคอมพิวเตอร์ที่สามารถจับต้องได้ มองเห็นได้ด้วยตาเปล่า ตัวอย่างเช่น จอภาพ แป้นพิมพ์ เมาส์ และชิ้นส่วนภายในตัวเครื่อง</p>
+    <p class="reveal">ฮาร์ดแวร์แตกต่างจาก <strong>ซอฟต์แวร์ (Software)</strong> ตรงที่ซอฟต์แวร์เป็นโปรแกรมหรือชุดคำสั่งที่ไม่มีตัวตนทางกายภาพ</p>
+
+    <div class="info-box reveal"><strong>💡 จำง่าย ๆ</strong> ฮาร์ดแวร์ = สิ่งที่จับต้องได้ (Hard = แข็ง) · ซอฟต์แวร์ = สิ่งที่จับต้องไม่ได้ (Soft = อ่อน/นามธรรม)</div>
+
+    <h2 class="reveal">ส่วนประกอบหลักของคอมพิวเตอร์</h2>
+    <h3 class="reveal">1. หน่วยประมวลผลกลาง (CPU)</h3>
+    <p class="reveal"><strong>CPU (Central Processing Unit)</strong> หรือ "สมองของคอมพิวเตอร์" เป็นชิปที่ทำหน้าที่คำนวณและประมวลผลทุกอย่าง ความเร็ว CPU วัดด้วยหน่วย <strong>GHz</strong> และมีหลาย <strong>คอร์ (Core)</strong></p>
+
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">⚡</div><h4>ความเร็วสัญญาณนาฬิกา</h4><p>วัดเป็น GHz บอกว่า CPU ทำงานได้กี่รอบต่อวินาที</p></div>
+      <div class="concept-card"><div class="icon">🔲</div><h4>จำนวนคอร์ (Core)</h4><p>ยิ่งมีคอร์มาก ยิ่งทำงานพร้อมกันได้มาก</p></div>
+      <div class="concept-card"><div class="icon">📦</div><h4>แคช (Cache)</h4><p>หน่วยความจำขนาดเล็กที่เร็วมากอยู่ใน CPU</p></div>
+      <div class="concept-card"><div class="icon">🌡️</div><h4>ความร้อน (TDP)</h4><p>CPU ที่ทำงานหนักจะร้อน จึงต้องมีพัดลมระบายความร้อน</p></div>
+    </div>
+
+    <h3 class="reveal">2. หน่วยความจำหลัก (RAM)</h3>
+    <p class="reveal"><strong>RAM (Random Access Memory)</strong> คือหน่วยความจำชั่วคราวที่ใช้เก็บข้อมูลและโปรแกรมที่กำลังทำงานอยู่ เมื่อปิดเครื่องข้อมูลจะหายไป</p>
+    <div class="info-box reveal"><strong>🎓 เปรียบเทียบ</strong> RAM เหมือน "โต๊ะทำงาน" — โต๊ะกว้างวางของได้เยอะ | ฮาร์ดดิสก์เหมือน "ตู้เก็บของ" — เก็บได้เยอะแต่ต้องเดินไปหยิบ</div>
+
+    <h3 class="reveal">3. อุปกรณ์เก็บข้อมูล (Storage)</h3>
+    <table class="data-table reveal">
+      <thead><tr><th>ประเภท</th><th>ชื่อเต็ม</th><th>ความเร็ว</th><th>ราคา</th></tr></thead>
+      <tbody>
+        <tr><td><strong>HDD</strong></td><td>Hard Disk Drive</td><td>100–200 MB/s</td><td>ถูก</td></tr>
+        <tr><td><strong>SSD</strong></td><td>Solid State Drive</td><td>500–7,000 MB/s</td><td>แพงกว่า</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="reveal">4. เมนบอร์ด (Motherboard)</h3>
+    <p class="reveal">แผงวงจรหลักที่เชื่อมต่อชิ้นส่วนทั้งหมดเข้าด้วยกัน</p>
+
+    <h3 class="reveal">5. การ์ดแสดงผล (GPU)</h3>
+    <p class="reveal"><strong>GPU</strong> ทำหน้าที่ประมวลผลภาพและวิดีโอ มีความสามารถในการประมวลผลแบบขนานสูงมาก</p>
+
+    <h2 class="reveal">อุปกรณ์ Input และ Output</h2>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">⌨️</div><h4>อุปกรณ์ Input</h4><p>ส่งข้อมูลเข้าคอมพิวเตอร์ เช่น แป้นพิมพ์ เมาส์ ไมโครโฟน กล้อง</p></div>
+      <div class="concept-card"><div class="icon">🖥️</div><h4>อุปกรณ์ Output</h4><p>ส่งผลลัพธ์ออกมา เช่น จอภาพ ลำโพง เครื่องพิมพ์</p></div>
+    </div>
+
+    <h2 class="reveal">สรุปบทเรียน</h2>
+    <ul class="reveal">
+      <li>🧠 <strong>CPU</strong> — สมองของคอมพิวเตอร์</li>
+      <li>💾 <strong>RAM</strong> — หน่วยความจำชั่วคราว</li>
+      <li>💿 <strong>Storage</strong> — เก็บข้อมูลถาวร</li>
+      <li>🔌 <strong>Motherboard</strong> — เชื่อมทุกอย่างเข้าด้วยกัน</li>
+      <li>🎨 <strong>GPU</strong> — ประมวลผลภาพ</li>
+    </ul>
+
+    <div class="lesson-nav">
+      <a href="../index.html">← กลับหน้าหลัก</a>
+      <a href="lesson2.html">บทที่ 2: ซอฟต์แวร์ →</a>
+    </div>
+  </div>
+  <script src="../script.js"></script>
+</body>
+</html>

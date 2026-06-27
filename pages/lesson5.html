@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 5 — ความปลอดภัยทางไซเบอร์ | CompLearn</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { background: #fff; }
+    .progress-bar-wrap { position: fixed; top: 56px; left: 0; right: 0; height: 3px; background: rgba(0,0,0,0.06); z-index: 999; }
+    #readProgress { height: 100%; width: 0; background: linear-gradient(90deg,#ff3b30,#ff6b6b); transition: width 0.1s; }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar"><div class="nav-inner"><a href="../index.html" class="nav-logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg><span>CompLearn</span></a><ul class="nav-links" id="navLinks"><li><a href="../index.html#lessons">บทเรียน</a></li><li><a href="../index.html#topics">หัวข้อ</a></li><li><a href="../index.html#about">เกี่ยวกับ</a></li></ul><button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button></div></nav>
+  <div class="progress-bar-wrap"><div id="readProgress"></div></div>
+
+  <div class="lesson-hero">
+    <a href="../index.html" class="lesson-back">← กลับหน้าหลัก</a>
+    <div class="lesson-badge badge-red">🔐 บทที่ 5 · ความปลอดภัย</div>
+    <h1>ความปลอดภัย<br>ทางไซเบอร์</h1>
+    <p class="lead">เรียนรู้วิธีปกป้องตนเองจากภัยคุกคามออนไลน์ ตั้งรหัสผ่านอย่างมั่นใจ และท่องอินเทอร์เน็ตอย่างปลอดภัย</p>
+  </div>
+
+  <div class="lesson-body">
+    <h2 class="reveal">ภัยคุกคามทางไซเบอร์</h2>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="icon">🦠</div><h4>มัลแวร์</h4><p>ซอฟต์แวร์อันตราย: ไวรัส เวิร์ม โทรจัน แรนซัมแวร์</p></div>
+      <div class="concept-card"><div class="icon">🎣</div><h4>ฟิชชิ่ง</h4><p>หลอกลวงด้วยอีเมล/เว็บปลอมให้กรอกข้อมูลส่วนตัว</p></div>
+      <div class="concept-card"><div class="icon">💀</div><h4>แรนซัมแวร์</h4><p>เข้ารหัสไฟล์แล้วเรียกค่าไถ่</p></div>
+      <div class="concept-card"><div class="icon">👁️</div><h4>สปายแวร์</h4><p>แอบสอดแนมข้อมูลและรหัสผ่าน</p></div>
+    </div>
+
+    <h2 class="reveal">วิธีป้องกันมัลแวร์</h2>
+    <ul class="reveal">
+      <li>✅ ติดตั้งและอัปเดต Antivirus อยู่เสมอ</li>
+      <li>✅ อัปเดต OS และแอปให้เป็นเวอร์ชันล่าสุด</li>
+      <li>✅ ไม่ดาวน์โหลดไฟล์จากเว็บที่ไม่น่าเชื่อถือ</li>
+      <li>✅ ไม่เปิดไฟล์แนบจากคนแปลกหน้า</li>
+      <li>✅ สำรองข้อมูลเป็นประจำ (Backup)</li>
+    </ul>
+
+    <h2 class="reveal">รหัสผ่านที่ดี</h2>
+    <table class="data-table reveal">
+      <thead><tr><th>ตัวอย่าง</th><th>ความแข็งแรง</th><th>เหตุผล</th></tr></thead>
+      <tbody>
+        <tr><td><code>123456</code></td><td>❌ แย่มาก</td><td>เดาง่าย ถูกแฮ็กมากที่สุด</td></tr>
+        <tr><td><code>password</code></td><td>❌ แย่</td><td>คำในพจนานุกรม</td></tr>
+        <tr><td><code>7kL#mT9!xR&wQ3</code></td><td>✅ ดีมาก</td><td>สุ่ม ผสมตัวอักษร ตัวเลข สัญลักษณ์</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box reveal"><strong>🔑 สูตรรหัสผ่านที่ดี</strong> 12 ตัวขึ้นไป · ผสมพิมพ์ใหญ่+เล็ก+ตัวเลข+สัญลักษณ์ · ไม่ใช้ข้อมูลส่วนตัว · ไม่ซ้ำกันทุกเว็บ</div>
+
+    <h2 class="reveal">Two-Factor Authentication (2FA)</h2>
+    <p class="reveal">เพิ่มชั้นความปลอดภัย นอกจากรหัสผ่านยังต้องยืนยันด้วย OTP, Authenticator App หรือลายนิ้วมือ</p>
+
+    <div class="tip-box reveal"><strong>✅ แนะนำ</strong> เปิด 2FA ทุกเว็บที่มีให้ โดยเฉพาะอีเมล ธนาคาร และ Social Media</div>
+
+    <h2 class="reveal">สังเกตฟิชชิ่ง</h2>
+    <ul class="reveal">
+      <li>⚠️ ผู้ส่งใช้อีเมลแปลก เช่น support@g00gle-security.com</li>
+      <li>⚠️ ข้อความเร่งด่วน "บัญชีจะถูกปิดใน 24 ชม."</li>
+      <li>⚠️ URL ไม่ตรงกับเว็บจริง</li>
+      <li>⚠️ ขอข้อมูลรหัสผ่านผ่านอีเมล/SMS</li>
+    </ul>
+
+    <div class="warn-box reveal"><strong>⚠️ กฎทอง</strong> ไม่มีธนาคารหรือบริษัทใดจะขอรหัสผ่านผ่านอีเมลหรือ SMS — สงสัยเสมอว่าเป็นของปลอม!</div>
+
+    <h2 class="reveal">สรุปบทเรียน</h2>
+    <ul class="reveal">
+      <li>🛡️ ภัยคุกคามหลัก: มัลแวร์ ฟิชชิ่ง แรนซัมแวร์</li>
+      <li>🔑 รหัสผ่านต้องยาว ซับซ้อน ไม่ซ้ำกัน</li>
+      <li>📱 เปิด 2FA ทุกบัญชี</li>
+      <li>🎣 สังเกตฟิชชิ่ง: URL แปลก ข้อความเร่งด่วน</li>
+      <li>👣 ทุกการกระทำออนไลน์ทิ้งรอยเท้าดิจิทัล</li>
+    </ul>
+
+    <div class="lesson-nav">
+      <a href="lesson4.html">← บทที่ 4: ข้อมูลดิจิทัล</a>
+      <a href="../index.html">กลับหน้าหลัก →</a>
+    </div>
+  </div>
+  <script src="../script.js"></script>
+</body>
+</html>
